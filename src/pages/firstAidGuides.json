@@ -1,0 +1,2348 @@
+[
+  {
+    "id": 1,
+    "title": "CPR (Cardiopulmonary Resuscitation)",
+    "category": "Cardiac",
+    "emergency": "Critical",
+    "estimatedTime": "Until help arrives",
+    "steps": [
+      "Check responsiveness - tap shoulders and shout 'Are you OK?'",
+      "Call 108 immediately and ask for an AED if available",
+      "Position hands on center of chest, between nipples",
+      "Push hard and fast at least 2 inches deep, 100-120 compressions/min",
+      "Allow complete chest recoil between compressions",
+      "Give 30 compressions, then 2 rescue breaths",
+      "Continue 30:2 cycles until emergency services arrive",
+      "Switch rescuers every 2 minutes to prevent fatigue"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=CPR+(Cardiopulmonary+Resuscitation)+first+aid+guide",
+    "warnings": [
+      "Don't give up - Continue until professionals arrive",
+      "Ensure scene safety first"
+    ],
+    "keywords": ["cpr", "heart attack", "unconscious", "no breathing", "compressions", "cardiac arrest"]
+  },
+  {
+    "id": 2,
+    "title": "Choking (Heimlich Maneuver)",
+    "category": "Respiratory",
+    "emergency": "Critical",
+    "estimatedTime": "1-2 minutes",
+    "steps": [
+      "Ask 'Are you choking?' - If they can't speak, act immediately",
+      "Stand behind the person, wrap arms around their waist",
+      "Make a fist and place thumb side against upper abdomen",
+      "Grasp fist with other hand, just above the navel",
+      "Give quick upward thrusts - 'J' shaped motion",
+      "Continue until object is expelled or person becomes unconscious",
+      "If unconscious, begin CPR immediately"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Choking+(Heimlich+Maneuver)+first+aid+guide",
+    "warnings": [
+      "For pregnant/obese: chest thrusts instead",
+      "Infants: back blows and chest thrusts"
+    ],
+    "keywords": ["choking", "heimlich", "blocked airway", "can't breathe", "swallowed object"]
+  },
+  {
+    "id": 3,
+    "title": "Heart Attack Response",
+    "category": "Cardiac",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "Call 108 immediately - every minute counts",
+      "Have person sit or lie down comfortably",
+      "Loosen tight clothing around neck and chest",
+      "Give aspirin (300mg) if not allergic and conscious",
+      "Monitor breathing and pulse continuously",
+      "Be prepared to perform CPR if they become unconscious",
+      "Keep person calm and reassured until help arrives"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Heart+Attack+Response+first+aid+guide",
+    "warnings": [
+      "Never give aspirin if allergic",
+      "Don't leave person alone"
+    ],
+    "keywords": ["heart attack", "chest pain", "myocardial infarction", "cardiac", "aspirin"]
+  },
+  {
+    "id": 4,
+    "title": "Stroke Recognition (FAST)",
+    "category": "Neurological",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "F - Face: Ask to smile, check for facial drooping",
+      "A - Arms: Ask to raise both arms, check for weakness",
+      "S - Speech: Ask to repeat a phrase, check for slurred speech",
+      "T - Time: Note time of symptom onset, call 108 immediately",
+      "Keep person lying down with head slightly elevated",
+      "Monitor airway, breathing, and consciousness",
+      "Do not give food, water, or medications"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Stroke+Recognition+(FAST)+first+aid+guide",
+    "warnings": [
+      "Time is brain - act within 3 hours",
+      "Don't give anything by mouth"
+    ],
+    "keywords": ["stroke", "fast", "face drooping", "arm weakness", "speech slurred", "brain attack"]
+  },
+  {
+    "id": 5,
+    "title": "Severe Bleeding Control",
+    "category": "Trauma",
+    "emergency": "High",
+    "estimatedTime": "5-10 minutes",
+    "steps": [
+      "Ensure scene safety and use protective equipment",
+      "Apply direct pressure with clean cloth or gauze",
+      "Elevate the injured area above heart level if possible",
+      "Apply pressure to arterial pressure points if needed",
+      "Use tourniquet only if bleeding won't stop (above wound)",
+      "Do NOT remove embedded objects - stabilize around them",
+      "Monitor for shock symptoms and treat accordingly",
+      "Document time of injury and treatments applied"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Severe+Bleeding+Control+first+aid+guide",
+    "warnings": [
+      "Never remove embedded objects",
+      "Tourniquet is last resort"
+    ],
+    "keywords": ["bleeding", "cut", "wound", "hemorrhage", "tourniquet", "pressure", "laceration"]
+  },
+  {
+    "id": 6,
+    "title": "Shock Treatment",
+    "category": "Trauma",
+    "emergency": "High",
+    "estimatedTime": "Ongoing care",
+    "steps": [
+      "Treat underlying cause (bleeding, burns, etc.)",
+      "Have person lie down with legs elevated 12 inches",
+      "Keep person warm with blankets but not overheated",
+      "Loosen tight clothing to improve circulation",
+      "Monitor airway, breathing, and pulse continuously",
+      "Do not give food or water",
+      "Reassure and keep person calm",
+      "Be prepared to perform CPR if necessary"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Shock+Treatment+first+aid+guide",
+    "warnings": [
+      "Don't elevate legs if spinal injury suspected",
+      "Monitor vital signs closely"
+    ],
+    "keywords": ["shock", "pale skin", "rapid pulse", "hypovolemic", "trauma", "faint"]
+  },
+  {
+    "id": 7,
+    "title": "Head Injury Management",
+    "category": "Trauma",
+    "emergency": "High",
+    "estimatedTime": "Ongoing monitoring",
+    "steps": [
+      "Keep person still and spine aligned",
+      "Apply ice wrapped in cloth to swelling (not directly)",
+      "Monitor level of consciousness continuously",
+      "Watch for signs: confusion, vomiting, seizures, unequal pupils",
+      "Keep airway clear and check breathing regularly",
+      "Do not move person unless absolutely necessary",
+      "Document changes in consciousness level",
+      "Seek immediate medical attention"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Head+Injury+Management+first+aid+guide",
+    "warnings": [
+      "Assume spinal injury until proven otherwise",
+      "Never leave person alone"
+    ],
+    "keywords": ["head injury", "concussion", "trauma", "headache", "dizzy", "vomiting", "skull"]
+  },
+  {
+    "id": 8,
+    "title": "Burn Treatment",
+    "category": "Burns",
+    "emergency": "Medium",
+    "estimatedTime": "20+ minutes cooling",
+    "steps": [
+      "Remove person from heat source safely",
+      "Cool burn with lukewarm running water for 20+ minutes",
+      "Remove loose clothing and jewelry before swelling",
+      "Cover burn with sterile, non-stick bandage or clean cloth",
+      "Do NOT use ice, butter, or home remedies",
+      "Give over-the-counter pain medication if appropriate",
+      "Seek medical attention for burns larger than palm size",
+      "Watch for signs of infection over following days"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Burn+Treatment+first+aid+guide",
+    "warnings": [
+      "Never use ice or butter",
+      "Seek medical help for facial/genital burns"
+    ],
+    "keywords": ["burn", "scald", "fire", "hot water", "blister", "thermal"]
+  },
+  {
+    "id": 9,
+    "title": "Hypothermia Treatment",
+    "category": "Environmental",
+    "emergency": "High",
+    "estimatedTime": "Gradual rewarming",
+    "steps": [
+      "Move person to warm, dry shelter immediately",
+      "Remove wet clothing carefully and gently",
+      "Warm person gradually with blankets and body heat",
+      "Cover head and neck - major heat loss areas",
+      "Give warm, non-alcoholic, non-caffeinated drinks if conscious",
+      "Monitor breathing and pulse continuously",
+      "Handle person gently to avoid cardiac arrest",
+      "Seek immediate medical attention"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hypothermia+Treatment+first+aid+guide",
+    "warnings": [
+      "Rewarm gradually",
+      "No alcohol or caffeine",
+      "Handle very gently"
+    ],
+    "keywords": ["hypothermia", "cold", "freezing", "shivering", "low body temperature"]
+  },
+  {
+    "id": 10,
+    "title": "Heat Stroke Emergency",
+    "category": "Environmental",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate cooling",
+    "steps": [
+      "Move person to cool, shaded area immediately",
+      "Remove excess clothing to help cooling",
+      "Apply cool water to skin and fan aggressively",
+      "Place ice packs on neck, armpits, and groin",
+      "Monitor body temperature if thermometer available",
+      "Do not give fluids if person is unconscious",
+      "Be prepared for seizures or loss of consciousness",
+      "Continue cooling until emergency services arrive"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Heat+Stroke+Emergency+first+aid+guide",
+    "warnings": [
+      "This is life-threatening",
+      "Cool aggressively",
+      "Monitor for seizures"
+    ],
+    "keywords": ["heat stroke", "sun stroke", "hot", "overheating", "high temperature", "hyperthermia"]
+  },
+  {
+    "id": 11,
+    "title": "Fracture Immobilization",
+    "category": "Fractures",
+    "emergency": "Medium",
+    "estimatedTime": "Until medical care",
+    "steps": [
+      "Do not move person unless in immediate danger",
+      "Support the injured area above and below fracture",
+      "Apply splint using rigid materials (boards, magazines)",
+      "Pad splint with soft materials for comfort",
+      "Secure splint with bandages, not too tight",
+      "Check circulation, sensation, and movement below injury",
+      "Apply ice wrapped in cloth to reduce swelling",
+      "Monitor for signs of shock and treat if necessary"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Fracture+Immobilization+first+aid+guide",
+    "warnings": [
+      "Don't try to realign bones",
+      "Check circulation frequently"
+    ],
+    "keywords": ["fracture", "broken bone", "splint", "immobilize", "cast", "injury"]
+  },
+  {
+    "id": 12,
+    "title": "Spinal Injury Precautions",
+    "category": "Trauma",
+    "emergency": "Critical",
+    "estimatedTime": "Until medical care",
+    "steps": [
+      "Do NOT move person unless life-threatening danger",
+      "Keep head, neck, and spine in straight alignment",
+      "Support head and neck manually if necessary",
+      "If must move, use multiple people and move as one unit",
+      "Monitor airway without tilting head - use jaw thrust",
+      "Cover person with blanket to maintain body temperature",
+      "Continuously monitor breathing and consciousness",
+      "Talk to person to keep them calm and still"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Spinal+Injury+Precautions+first+aid+guide",
+    "warnings": [
+      "Assume spinal injury with head trauma",
+      "Movement can cause paralysis"
+    ],
+    "keywords": ["spinal injury", "back injury", "neck injury", "paralysis", "spine", "vertebrae"]
+  },
+  {
+    "id": 13,
+    "title": "Poisoning Response",
+    "category": "Poisoning",
+    "emergency": "High",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "Call Poison Control: 1800-111-999 immediately",
+      "Identify the poison and amount ingested if possible",
+      "Do NOT induce vomiting unless told by poison control",
+      "If poison on skin, flush with water for 15-20 minutes",
+      "If in eyes, flush with clean water for 15-20 minutes",
+      "Keep person calm and monitor vital signs",
+      "Save poison container and any vomit for medical team",
+      "Follow poison control or medical team instructions exactly"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Poisoning+Response+first+aid+guide",
+    "warnings": [
+      "Never induce vomiting unless instructed",
+      "Save poison container"
+    ],
+    "keywords": ["poison", "ingestion", "toxic", "swallowed", "overdose", "chemical"]
+  },
+  {
+    "id": 14,
+    "title": "Drug Overdose Emergency",
+    "category": "Poisoning",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "Call 108 immediately - this is life-threatening",
+      "Keep person awake and breathing if possible",
+      "Place in recovery position if unconscious but breathing",
+      "Perform rescue breathing or CPR if not breathing",
+      "Do not leave person alone at any time",
+      "Gather information about drugs taken if safe to do so",
+      "Do not give food, water, or try to make them vomit",
+      "Monitor breathing and pulse until help arrives"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Drug+Overdose+Emergency+first+aid+guide",
+    "warnings": [
+      "This is life-threatening",
+      "Stay with person",
+      "Be honest with medical team"
+    ],
+    "keywords": ["overdose", "drugs", "pills", "narcotics", "unconscious", "naloxone", "narcan"]
+  },
+  {
+    "id": 15,
+    "title": "Severe Allergic Reaction (Anaphylaxis)",
+    "category": "Allergic",
+    "emergency": "Critical",
+    "estimatedTime": "Minutes count",
+    "steps": [
+      "Call 108 immediately - this can be fatal",
+      "Help person use their epinephrine auto-injector if available",
+      "Remove or avoid further exposure to allergen",
+      "Help person sit up if breathing is difficult",
+      "Loosen tight clothing around neck and chest",
+      "Be prepared to perform CPR if person becomes unconscious",
+      "Second dose of epinephrine may be needed after 15 minutes",
+      "Continue monitoring until emergency services arrive"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Severe+Allergic+Reaction+(Anaphylaxis)+first+aid+guide",
+    "warnings": [
+      "Use epinephrine immediately",
+      "Second dose may be needed",
+      "This is life-threatening"
+    ],
+    "keywords": ["anaphylaxis", "allergy", "allergic reaction", "epipen", "hives", "swelling", "difficulty breathing"]
+  },
+  {
+    "id": 16,
+    "title": "Seizure First Aid",
+    "category": "Neurological",
+    "emergency": "Medium",
+    "estimatedTime": "Usually 1-3 minutes",
+    "steps": [
+      "Stay calm and note the time seizure starts",
+      "Clear area of dangerous objects - protect person from injury",
+      "Place something soft under person's head",
+      "Turn person onto their side to keep airway clear",
+      "Do NOT put anything in person's mouth",
+      "Do NOT hold person down or try to stop movements",
+      "Time the seizure - call 108 if over 5 minutes",
+      "Stay with person and offer reassurance as they recover"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Seizure+First+Aid+first+aid+guide",
+    "warnings": [
+      "Never put anything in mouth",
+      "Call 108 if seizure lasts over 5 minutes"
+    ],
+    "keywords": ["seizure", "convulsion", "epilepsy", "fit", "shaking", "uncontrolled movement"]
+  },
+  {
+    "id": 17,
+    "title": "Diabetic Emergency",
+    "category": "Medical",
+    "emergency": "High",
+    "estimatedTime": "15-20 minutes",
+    "steps": [
+      "Ask if person is diabetic and check blood sugar if possible",
+      "If conscious and blood sugar low: give glucose tablets or sweet drink",
+      "If unconscious: place in recovery position, call 108",
+      "Monitor breathing and pulse continuously",
+      "Do not give insulin unless you are trained medical personnel",
+      "If person improves, encourage them to eat a proper meal",
+      "Stay with person until fully recovered or help arrives",
+      "Be prepared to perform CPR if condition worsens"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Diabetic+Emergency+first+aid+guide",
+    "warnings": [
+      "Don't give insulin unless trained",
+      "Monitor closely after treatment"
+    ],
+    "keywords": ["diabetic", "diabetes", "low blood sugar", "high blood sugar", "hypoglycemia", "hyperglycemia", "insulin"]
+  },
+  {
+    "id": 18,
+    "title": "Emergency Childbirth",
+    "category": "Obstetric",
+    "emergency": "High",
+    "estimatedTime": "Variable",
+    "steps": [
+      "Call 108 immediately and stay on line for guidance",
+      "Help mother find comfortable position, usually semi-sitting",
+      "Wash hands thoroughly and gather clean towels/blankets",
+      "Do not try to delay or stop the birth",
+      "Support baby's head as it emerges, do not pull",
+      "Clear baby's mouth and nose gently with finger",
+      "Wrap baby in clean blanket and place on mother's chest",
+      "Keep both mother and baby warm until help arrives"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Emergency+Childbirth+first+aid+guide",
+    "warnings": [
+      "Never pull on baby",
+      "Keep both warm",
+      "Cut cord only if trained"
+    ],
+    "keywords": ["childbirth", "labor", "delivery", "baby", "pregnant", "giving birth", "obstetric"]
+  },
+  {
+    "id": 19,
+    "title": "Drowning Rescue",
+    "category": "Water Emergency",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "Ensure your own safety first - don't become a victim",
+      "Call 108 immediately or have someone else do it",
+      "Remove person from water safely using reaching aids if possible",
+      "Check for consciousness and breathing",
+      "If not breathing, start rescue breathing immediately",
+      "Begin CPR if no pulse detected",
+      "Turn head to side if person vomits during rescue breathing",
+      "Continue CPR until emergency services arrive or person recovers"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Drowning+Rescue+first+aid+guide",
+    "warnings": [
+      "Don't enter water unless trained",
+      "Hypothermia risk",
+      "Spinal injury possible"
+    ],
+    "keywords": ["drowning", "water rescue", "swimming", "unconscious in water", "cpr"]
+  },
+  {
+    "id": 20,
+    "title": "Electric Shock Emergency",
+    "category": "Electrical",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "DO NOT touch the person if still in contact with electricity",
+      "Turn off power source at circuit breaker if possible",
+      "Use non-conductive object (dry wood/plastic) to separate victim",
+      "Call 108 immediately",
+      "Check breathing and pulse once safe to touch",
+      "Begin CPR if necessary",
+      "Cover electrical burns with sterile gauze",
+      "Monitor for shock symptoms and treat accordingly"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Electric+Shock+Emergency+first+aid+guide",
+    "warnings": [
+      "Never touch victim while electrified",
+      "Check for entry and exit burns"
+    ],
+    "keywords": ["electric shock", "electrocution", "power line", "electrical burn", "zap"]
+  },
+  {
+    "id": 21,
+    "title": "Carbon Monoxide Poisoning",
+    "category": "Poisoning",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate evacuation",
+    "steps": [
+      "Get person to fresh air immediately",
+      "Call 108 and report carbon monoxide exposure",
+      "Do not re-enter contaminated area without protection",
+      "Check breathing and consciousness",
+      "Give oxygen if available and trained",
+      "Monitor vital signs continuously",
+      "Be prepared to perform CPR",
+      "Evacuate other people from the area"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Carbon+Monoxide+Poisoning+first+aid+guide",
+    "warnings": [
+      "Evacuate area immediately",
+      "Don't use generators indoors",
+      "Check detectors regularly"
+    ],
+    "keywords": ["carbon monoxide", "co poisoning", "gas leak", "silent killer", "drowsy", "headache"]
+  },
+  {
+    "id": 22,
+    "title": "Severe Allergic Reaction (Food)",
+    "category": "Allergic",
+    "emergency": "Critical",
+    "estimatedTime": "Minutes matter",
+    "steps": [
+      "Identify and remove allergen source immediately",
+      "Call 108 - this can be fatal within minutes",
+      "Help person use epinephrine auto-injector if available",
+      "Have person lie down with legs elevated if conscious",
+      "If breathing difficulty, help person sit upright",
+      "Loosen tight clothing around neck and chest",
+      "Be prepared for second dose of epinephrine after 15 minutes",
+      "Monitor continuously until medical help arrives"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Severe+Allergic+Reaction+(Food)+first+aid+guide",
+    "warnings": [
+      "Epinephrine is life-saving",
+      "Symptoms can return",
+      "Never delay calling help"
+    ],
+    "keywords": ["food allergy", "anaphylaxis", "peanuts", "shellfish", "hives", "swelling", "epipen"]
+  },
+  {
+    "id": 23,
+    "title": "Hypothermia (Severe Cold Exposure)",
+    "category": "Environmental",
+    "emergency": "High",
+    "estimatedTime": "Gradual warming",
+    "steps": [
+      "Move person indoors or to warm shelter immediately",
+      "Handle very gently - sudden movements can cause cardiac arrest",
+      "Remove wet clothing carefully and slowly",
+      "Wrap in warm blankets, covering head and neck",
+      "Give warm, non-alcoholic drinks if conscious",
+      "Apply heat to trunk, not arms and legs first",
+      "Monitor breathing and be ready for CPR",
+      "Seek immediate medical attention"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hypothermia+(Severe+Cold+Exposure)+first+aid+guide",
+    "warnings": [
+      "Handle very gently",
+      "Warm gradually",
+      "No alcohol or caffeine"
+    ],
+    "keywords": ["hypothermia", "cold exposure", "freezing", "shivering", "low body temperature", "frostbite"]
+ },
+  {
+    "id": 24,
+    "title": "Heat Exhaustion vs Heat Stroke",
+    "category": "Environmental",
+    "emergency": "High",
+    "estimatedTime": "Immediate cooling",
+    "steps": [
+      "Move person to cool, shaded area immediately",
+      "Remove excess clothing to help heat loss",
+      "Apply cool water to skin and fan vigorously",
+      "Place ice packs on neck, armpits, and groin areas",
+      "If conscious and not vomiting, give cool water",
+      "Monitor temperature if thermometer available",
+      "Call 108 if temperature above 103°F or altered mental state",
+      "Continue aggressive cooling until help arrives"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Heat+Exhaustion+vs+Heat+Stroke+first+aid+guide",
+    "warnings": [
+      "Heat stroke is life-threatening",
+      "Cool aggressively",
+      "Monitor mental status"
+    ],
+    "keywords": ["heat exhaustion", "heat stroke", "sun stroke", "dehydration", "overheating", "cramps"]
+  },
+  {
+    "id": 25,
+    "title": "Severe Asthma Attack",
+    "category": "Respiratory",
+    "emergency": "High",
+    "estimatedTime": "Immediate intervention",
+    "steps": [
+      "Help person sit upright, leaning slightly forward",
+      "Assist with rescue inhaler (usually blue) - 4-6 puffs",
+      "Call 108 if no improvement in 15 minutes",
+      "Stay calm and reassure the person",
+      "Loosen tight clothing around chest and neck",
+      "Monitor breathing - call 108 if lips turn blue",
+      "Continue rescue medication as directed",
+      "Be prepared to assist with emergency medications"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Severe+Asthma+Attack+first+aid+guide",
+    "warnings": [
+      "Blue lips = emergency",
+      "Don't delay calling 108",
+      "Keep person upright"
+    ],
+    "keywords": ["asthma", "wheezing", "inhaler", "breathing difficulty", "respiratory distress", "bronchodilator"]
+  },
+  {
+    "id": 26,
+    "title": "Chemical Burns",
+    "category": "Burns",
+    "emergency": "High",
+    "estimatedTime": "Immediate flushing",
+    "steps": [
+      "Flush with large amounts of water for 20+ minutes",
+      "Remove contaminated clothing while flushing",
+      "Do not neutralize chemicals - only flush with water",
+      "Call 108 and identify the chemical if possible",
+      "Continue flushing until emergency services arrive",
+      "Do not apply ointments or home remedies",
+      "Cover with sterile, non-stick bandage",
+      "Monitor for shock and breathing problems"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Chemical+Burns+first+aid+guide",
+    "warnings": [
+      "Flush immediately and continuously",
+      "Don't neutralize",
+      "Identify chemical"
+    ],
+    "keywords": ["chemical burn", "acid", "alkali", "corrosive", "splash", "flush"]
+  },
+  {
+    "id": 27,
+    "title": "Eye Injuries",
+    "category": "Eye Trauma",
+    "emergency": "High",
+    "estimatedTime": "Immediate protection",
+    "steps": [
+      "Do not rub or apply pressure to injured eye",
+      "For chemicals in eye: flush with clean water for 15+ minutes",
+      "For objects in eye: do not remove, cover both eyes",
+      "For cuts: cover with rigid shield, not gauze",
+      "Call 108 for all serious eye injuries",
+      "Cover uninjured eye to prevent movement",
+      "Keep person lying down if possible",
+      "Do not give pain medication before medical evaluation"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Eye+Injuries+first+aid+guide",
+    "warnings": [
+      "Don't remove embedded objects",
+      "Cover both eyes",
+      "Seek immediate care"
+    ],
+    "keywords": ["eye injury", "object in eye", "chemical in eye", "cut eye", "vision", "blindness"]
+  },
+  {
+    "id": 28,
+    "title": "Nosebleed (Severe)",
+    "category": "Bleeding",
+    "emergency": "Medium",
+    "estimatedTime": "10-15 minutes",
+    "steps": [
+      "Have person sit upright and lean slightly forward",
+      "Pinch soft part of nose firmly for 10-15 minutes",
+      "Apply ice pack to bridge of nose",
+      "Do not tilt head back - this can cause choking",
+      "Breathe through mouth during treatment",
+      "If bleeding doesn't stop after 20 minutes, seek medical help",
+      "After bleeding stops, avoid blowing nose for several hours",
+      "Apply petroleum jelly inside nostrils to prevent re-bleeding"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Nosebleed+(Severe)+first+aid+guide",
+    "warnings": [
+      "Don't tilt head back",
+      "Seek help if bleeding won't stop",
+      "Avoid nose blowing"
+    ],
+    "keywords": ["nosebleed", "epistaxis", "bleeding nose", "pinch nose", "blood"]
+  },
+  {
+    "id": 29,
+    "title": "Concussion Recognition",
+    "category": "Head Trauma",
+    "emergency": "High",
+    "estimatedTime": "Ongoing monitoring",
+    "steps": [
+      "Assess consciousness and memory immediately",
+      "Look for confusion, dizziness, nausea, or headache",
+      "Check pupils for equal size and reaction to light",
+      "Monitor for vomiting or increased drowsiness",
+      "Keep person awake and alert for first few hours",
+      "Apply ice to any swelling (wrapped in cloth)",
+      "Seek medical attention if any symptoms worsen",
+      "Wake person every 2 hours during first night if sleeping"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Concussion+Recognition+first+aid+guide",
+    "warnings": [
+      "Monitor closely for 24-48 hours",
+      "Seek help for worsening symptoms",
+      "No alcohol or medications"
+    ],
+    "keywords": ["concussion", "head injury", "dizzy", "headache", "memory loss", "vomiting", "trauma"]
+  },
+  {
+    "id": 30,
+    "title": "Panic Attack Management",
+    "category": "Mental Health",
+    "emergency": "Medium",
+    "estimatedTime": "15-30 minutes",
+    "steps": [
+      "Stay calm and reassure the person they are safe",
+      "Encourage slow, deep breathing exercises",
+      "Help them sit or lie down in comfortable position",
+      "Use grounding technique: name 5 things they can see",
+      "Speak in calm, soothing voice",
+      "Don't minimize their feelings or tell them to 'calm down'",
+      "Stay with them until symptoms subside",
+      "Encourage professional help if attacks are frequent"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Panic+Attack+Management+first+aid+guide",
+    "warnings": [
+      "Don't dismiss symptoms",
+      "Rule out medical emergency first",
+      "Professional help available"
+    ],
+    "keywords": ["panic attack", "anxiety", "hyperventilation", "shortness of breath", "dread", "grounding"]
+  },
+  {
+    "id": 31,
+    "title": "Dental Emergency (Knocked Out Tooth)",
+    "category": "Dental",
+    "emergency": "High",
+    "estimatedTime": "30 minutes critical",
+    "steps": [
+      "Find the tooth immediately - time is critical",
+      "Hold by crown only, never touch the root",
+      "Rinse gently with milk or clean water if dirty",
+      "Try to reinsert into socket if person is conscious",
+      "If cannot reinsert, store in milk or person's saliva",
+      "Control bleeding with gauze or clean cloth",
+      "Get to dentist within 30 minutes for best outcome",
+      "Give pain medication if needed"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Dental+Emergency+(Knocked+Out+Tooth)+first+aid+guide",
+    "warnings": [
+      "Time is critical - 30 minutes",
+      "Don't touch root",
+      "Store in milk"
+    ],
+    "keywords": ["knocked out tooth", "dental", "avulsed tooth", "tooth loss", "dentist"]
+  },
+  {
+    "id": 32,
+    "title": "Hyperventilation",
+    "category": "Respiratory",
+    "emergency": "Medium",
+    "estimatedTime": "10-15 minutes",
+    "steps": [
+      "Reassure person and encourage them to slow breathing",
+      "Have them breathe through pursed lips",
+      "Count breaths together: in for 4, out for 6",
+      "Do not use paper bag method - this can be dangerous",
+      "Help person sit down and relax shoulders",
+      "Encourage breathing from diaphragm, not chest",
+      "Stay with person until breathing normalizes",
+      "Seek medical help if symptoms don't improve"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hyperventilation+first+aid+guide",
+    "warnings": [
+      "Don't use paper bags",
+      "Rule out other causes",
+      "Seek help if no improvement"
+    ],
+    "keywords": ["hyperventilation", "over-breathing", "anxiety", "shortness of breath", "tingling"]
+  },
+  {
+    "id": 33,
+    "title": "Animal Bite Management",
+    "category": "Bite/Sting",
+    "emergency": "High",
+    "estimatedTime": "Immediate cleaning",
+    "steps": [
+      "Control bleeding with direct pressure",
+      "Clean wound thoroughly with soap and water",
+      "Rinse with clean water for 5-10 minutes",
+      "Apply antibiotic ointment if available",
+      "Cover with sterile bandage",
+      "Identify animal if possible for rabies assessment",
+      "Seek immediate medical attention for tetanus shot",
+      "Report to local animal control if wild or stray animal"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Animal+Bite+Management+first+aid+guide",
+    "warnings": [
+      "Rabies risk with wild animals",
+      "Tetanus shot needed",
+      "Clean thoroughly immediately"
+    ],
+    "keywords": ["animal bite", "dog bite", "cat bite", "rabies", "tetanus", "wound"]
+  },
+  {
+    "id": 34,
+    "title": "Snake Bite Emergency",
+    "category": "Bite/Sting",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate evacuation",
+    "steps": [
+      "Call 108 immediately - do not delay",
+      "Keep person calm and still to slow venom spread",
+      "Remove rings and tight clothing before swelling",
+      "Mark edge of swelling with pen and note time",
+      "Do NOT cut wound, suck venom, or apply tourniquet",
+      "Do NOT apply ice or give alcohol",
+      "Identify snake if safely possible (photo from distance)",
+      "Transport to hospital immediately, carry if necessary"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Snake+Bite+Emergency+first+aid+guide",
+    "warnings": [
+      "No cutting or sucking",
+      "Keep victim still",
+      "Hospital immediately"
+    ],
+    "keywords": ["snake bite", "venom", "poisonous", "antivenom", "cobra", "viper"]
+  },
+  {
+    "id": 35,
+    "title": "Insect Sting (Multiple/Severe)",
+    "category": "Bite/Sting",
+    "emergency": "High",
+    "estimatedTime": "Immediate treatment",
+    "steps": [
+      "Remove person from area to prevent more stings",
+      "Remove visible stingers by scraping, don't pinch",
+      "Apply cold compress to reduce swelling and pain",
+      "Give antihistamine (like Benadryl) if available",
+      "Watch for signs of severe allergic reaction",
+      "For multiple stings: seek medical attention",
+      "Monitor breathing and consciousness closely",
+      "Use epinephrine if available and person has severe allergy"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Insect+Sting+(Multiple/Severe)+first+aid+guide",
+    "warnings": [
+      "Watch for allergic reactions",
+      "Multiple stings can be dangerous",
+      "Remove stingers properly"
+    ],
+    "keywords": ["insect sting", "bee sting", "wasp sting", "hornet", "allergy", "anaphylaxis", "epipen"]
+  },
+  {
+    "id": 36,
+    "title": "Abdominal Trauma",
+    "category": "Trauma",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate medical care",
+    "steps": [
+      "Call 108 immediately - internal bleeding possible",
+      "Do not give food, water, or medications",
+      "Place person in comfortable position, usually lying down",
+      "Do not press on abdomen or try to push organs back",
+      "Cover any protruding organs with moist, sterile dressings",
+      "Monitor for signs of shock: pale skin, rapid pulse",
+      "Keep person warm but not overheated",
+      "Prepare for possible CPR if condition deteriorates"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Abdominal+Trauma+first+aid+guide",
+    "warnings": [
+      "Don't push organs back in",
+      "High risk of internal bleeding",
+      "Nothing by mouth"
+    ],
+    "keywords": ["abdominal trauma", "stomach wound", "internal bleeding", "evisceration", "blunt trauma", "penetrating trauma"]
+  },
+  {
+    "id": 37,
+    "title": "Amputation Injury",
+    "category": "Trauma",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "Call 108 immediately",
+      "Control bleeding with direct pressure above wound",
+      "Do not apply tourniquet unless bleeding won't stop",
+      "Find amputated part immediately",
+      "Wrap amputated part in moist, sterile gauze",
+      "Place wrapped part in plastic bag, then in ice water",
+      "Do not put part directly on ice",
+      "Transport both person and part to hospital immediately"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Amputation+Injury+first+aid+guide",
+    "warnings": [
+      "Don't put part directly on ice",
+      "Control bleeding first",
+      "Time critical for reattachment"
+    ],
+    "keywords": ["amputation", "severed limb", "cut off", "finger", "toe", "arm", "leg", "trauma"]
+  },
+  {
+    "id": 38,
+    "title": "Fainting (Syncope)",
+    "category": "General",
+    "emergency": "Medium",
+    "estimatedTime": "5-10 minutes recovery",
+    "steps": [
+      "If person feels faint: have them lie down immediately",
+      "Elevate legs 12 inches above heart level",
+      "Loosen tight clothing around neck and waist",
+      "Check for breathing and pulse",
+      "If unconscious over 1 minute, call 108",
+      "When person awakens, keep lying down for few minutes",
+      "Give water when fully conscious if not diabetic emergency",
+      "Seek medical attention if no clear cause"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Fainting+(Syncope)+first+aid+guide",
+    "warnings": [
+      "Rule out heart problems",
+      "Don't give water if diabetic",
+      "Medical evaluation needed"
+    ],
+    "keywords": ["fainting", "syncope", "passed out", "unconscious", "lightheaded", "dizzy"]
+  },
+  {
+    "id": 39,
+    "title": "Pregnancy Emergency Bleeding",
+    "category": "Obstetric",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate medical care",
+    "steps": [
+      "Call 108 immediately for any pregnancy bleeding",
+      "Have woman lie down with legs slightly elevated",
+      "Do not insert anything into vagina",
+      "Save any tissue that passes for medical examination",
+      "Monitor vital signs and consciousness",
+      "Keep woman warm and reassured",
+      "Do not give food or water",
+      "Prepare for possible shock treatment"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Pregnancy+Emergency+Bleeding+first+aid+guide",
+    "warnings": [
+      "All pregnancy bleeding is serious",
+      "Save any passed tissue",
+      "Immediate medical care needed"
+    ],
+    "keywords": ["pregnancy", "bleeding", "miscarriage", "obstetric", "vaginal bleeding", "pregnant"]
+  },
+  {
+    "id": 40,
+    "title": "Medication Overdose",
+    "category": "Poisoning",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate action",
+    "steps": [
+      "Call 108 and Poison Control: 1800-111-999",
+      "Try to identify medication and amount taken",
+      "Do not induce vomiting unless instructed",
+      "Keep person awake and talking if possible",
+      "If unconscious, place in recovery position",
+      "Monitor breathing and pulse continuously",
+      "Save pill bottle and any vomit for medical team",
+      "Be honest with medical personnel about substances involved"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Medication+Overdose+first+aid+guide",
+    "warnings": [
+      "Don't induce vomiting",
+      "Be honest with medical team",
+      "Every minute counts"
+    ],
+    "keywords": ["overdose", "pills", "medication", "poison", "unconscious", "naloxone", "narcan"]
+  },
+  {
+    "id": 41,
+    "title": "Eye Injuries and Foreign Objects",
+    "category": "Injuries",
+    "emergency": "High",
+    "estimatedTime": "Immediate care",
+    "steps": [
+      "Do not touch, rub, or remove object from eye",
+      "Call 108 for penetrating eye injuries",
+      "For chemicals: flush eye with clean water for 15-20 minutes",
+      "For small particles: try blinking or pull upper eyelid over lower",
+      "Cover both eyes with sterile gauze to prevent movement",
+      "Do not apply pressure to injured eye",
+      "Keep person lying flat on back during transport",
+      "Seek immediate medical attention for all serious eye injuries"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Eye+Injuries+and+Foreign+Objects+first+aid+guide",
+    "warnings": [
+      "Don't remove embedded objects",
+      "Cover both eyes",
+      "Chemical burns need immediate flushing"
+    ],
+    "keywords": ["eye injury", "foreign object", "something in eye", "chemical splash", "cut eye", "vision"]
+  },
+  {
+    "id": 42,
+    "title": "Nosebleed (Epistaxis)",
+    "category": "General",
+    "emergency": "Low",
+    "estimatedTime": "10-15 minutes",
+    "steps": [
+      "Have person sit upright and lean slightly forward",
+      "Pinch soft part of nose firmly with thumb and forefinger",
+      "Hold pressure continuously for 10-15 minutes",
+      "Breathe through mouth during this time",
+      "Apply ice pack to bridge of nose if available",
+      "Do not tilt head back or lie flat",
+      "Spit out any blood in mouth, don't swallow",
+      "Seek medical care if bleeding doesn't stop after 20 minutes"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Nosebleed+(Epistaxis)+first+aid+guide",
+    "warnings": [
+      "Don't tilt head back",
+      "Seek help if bleeding persists",
+      "Don't pack nose unless trained"
+    ],
+    "keywords": ["nosebleed", "epistaxis", "bleeding nose", "blood", "pinch nose"]
+  },
+  {
+    "id": 43,
+    "title": "Panic Attack Management",
+    "category": "Mental Health",
+    "emergency": "Medium",
+    "estimatedTime": "5-20 minutes",
+    "steps": [
+      "Stay calm and reassuring - panic attacks are not life-threatening",
+      "Help person sit down in a quiet, safe space",
+      "Encourage slow, deep breathing - count with them",
+      "Use 4-7-8 breathing: inhale 4, hold 7, exhale 8",
+      "Ground them: name 5 things they can see, 4 they can touch",
+      "Remind them that the feeling will pass",
+      "Stay with them until symptoms subside",
+      "Encourage professional help if attacks are frequent"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Panic+Attack+Management+first+aid+guide",
+    "warnings": [
+      "Don't minimize their feelings",
+      "Breathing exercises help",
+      "Professional help for recurring attacks"
+    ],
+    "keywords": ["panic attack", "anxiety", "hyperventilating", "fear", "dread", "grounding"]
+  },
+  {
+    "id": 44,
+    "title": "Hypothermia (Severe Cold Exposure)",
+    "category": "Environmental",
+    "emergency": "Critical",
+    "estimatedTime": "Gradual rewarming",
+    "steps": [
+      "Move person to warm, dry shelter immediately",
+      "Handle person very gently - rough movement can cause cardiac arrest",
+      "Remove wet clothing carefully and gradually",
+      "Wrap in blankets, covering head and neck",
+      "Give warm, sweet drinks if person is conscious",
+      "Do not give alcohol, caffeine, or hot drinks",
+      "Warm person gradually - skin-to-skin contact helps",
+      "Monitor breathing and be prepared for CPR"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hypothermia+(Severe+Cold+Exposure)+first+aid+guide",
+    "warnings": [
+      "Handle very gently",
+      "Gradual rewarming only",
+      "No alcohol or hot drinks"
+    ],
+    "keywords": ["hypothermia", "cold", "freezing", "shivering", "low temperature", "frostbite"]
+  },
+  {
+    "id": 45,
+    "title": "Hyperventilation Syndrome",
+    "category": "Respiratory",
+    "emergency": "Medium",
+    "estimatedTime": "5-15 minutes",
+    "steps": [
+      "Stay calm and help person sit down",
+      "Encourage slower, deeper breathing",
+      "Have them breathe into cupped hands (not paper bag)",
+      "Count breathing with them: in for 4, hold for 4, out for 6",
+      "Remove from stressful environment if possible",
+      "Reassure that symptoms will pass",
+      "Monitor for improvement in 10-15 minutes",
+      "Seek medical attention if symptoms don't improve"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hyperventilation+Syndrome+first+aid+guide",
+    "warnings": [
+      "Don't use paper bags",
+      "Address underlying anxiety",
+      "Medical help if persistent"
+    ],
+    "keywords": ["hyperventilation", "breathing fast", "anxiety", "panic", "tingling", "lightheaded"]
+  },
+  {
+    "id": 46,
+    "title": "Dislocation Management",
+    "category": "Fractures",
+    "emergency": "Medium",
+    "estimatedTime": "Until medical care",
+    "steps": [
+      "Do not attempt to relocate the joint",
+      "Support the injured limb in the position found",
+      "Apply ice wrapped in cloth to reduce swelling",
+      "Immobilize the joint above and below injury",
+      "Check circulation, sensation, and movement regularly",
+      "Monitor for signs of nerve or blood vessel damage",
+      "Seek immediate medical attention",
+      "Give pain medication if appropriate and not allergic"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Dislocation+Management+first+aid+guide",
+    "warnings": [
+      "Never try to relocate joint",
+      "Check circulation frequently",
+      "Immediate medical care needed"
+    ],
+    "keywords": ["dislocation", "joint out of socket", "shoulder", "finger", "knee", "immobilize"]
+  },
+  {
+    "id": 47,
+    "title": "Concussion Assessment",
+    "category": "Neurological",
+    "emergency": "High",
+    "estimatedTime": "Ongoing monitoring",
+    "steps": [
+      "Remove person from activity immediately",
+      "Assess consciousness: name, date, location, what happened",
+      "Look for signs: confusion, memory loss, headache, vomiting",
+      "Check pupils for size and reaction to light",
+      "Monitor for worsening symptoms over 24-48 hours",
+      "No return to physical activity until cleared by doctor",
+      "Wake person every 2-3 hours first night to check responses",
+      "Seek immediate medical attention for severe symptoms"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Concussion+Assessment+first+aid+guide",
+    "warnings": [
+      "No activity until cleared",
+      "Monitor for 24-48 hours",
+      "Worsening symptoms need immediate care"
+    ],
+    "keywords": ["concussion", "head injury", "hit head", "dizzy", "confused", "memory loss", "headache"]
+  },
+  {
+    "id": 48,
+    "title": "Crush Injury Management",
+    "category": "Trauma",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate medical care",
+    "steps": [
+      "Call 108 immediately - do not remove crushing object",
+      "Do not attempt to lift heavy objects without proper equipment",
+      "If object can be safely removed and has been crushing <15 minutes: remove quickly",
+      "If crushing >15 minutes: do not remove without medical supervision",
+      "Control any visible bleeding with direct pressure",
+      "Monitor for shock and treat accordingly",
+      "Prepare for possible cardiac arrest due to toxin release",
+      "Keep person calm and still until help arrives"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Crush+Injury+Management+first+aid+guide",
+    "warnings": [
+      "Don't remove object if >15 min crushing",
+      "Toxins released when pressure removed",
+      "Medical supervision needed"
+    ],
+    "keywords": ["crush injury", "trapped", "pinned", "heavy object", "trauma", "compartment syndrome"]
+  },
+  {
+    "id": 49,
+    "title": "Altitude Sickness (Severe)",
+    "category": "Environmental",
+    "emergency": "High",
+    "estimatedTime": "Immediate descent",
+    "steps": [
+      "Recognize symptoms: severe headache, confusion, difficulty walking",
+      "Descend immediately to lower altitude if possible",
+      "Give oxygen if available",
+      "Keep person warm and hydrated",
+      "Do not ascend further under any circumstances",
+      "Monitor for worsening brain or lung symptoms",
+      "Seek immediate medical attention or evacuation",
+      "Give acetazolamide if available and not allergic"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Altitude+Sickness+(Severe)+first+aid+guide",
+    "warnings": [
+      "Descend immediately",
+      "Can be fatal if ignored",
+      "Don't ascend with symptoms"
+    ],
+    "keywords": ["altitude sickness", "mountain sickness", "HACE", "HAPE", "high altitude", "oxygen"]
+  },
+  {
+    "id": 50,
+    "title": "Jellyfish/Marine Stings",
+    "category": "Bite/Sting",
+    "emergency": "Medium",
+    "estimatedTime": "30-60 minutes",
+    "steps": [
+      "Remove person from water immediately",
+      "Do not rub the area or use fresh water",
+      "Remove tentacles with tweezers, not bare hands",
+      "Rinse with hot water (104-113°F) for 20 minutes",
+      "Apply vinegar if available (neutralizes some stings)",
+      "Do not apply ice or alcohol",
+      "Give pain medication if needed and not allergic",
+      "Watch for signs of severe allergic reaction"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Jellyfish/Marine+Stings+first+aid+guide",
+    "warnings": [
+      "Don't use fresh water",
+      "Hot water, not cold",
+      "Watch for allergic reactions"
+    ],
+    "keywords": ["jellyfish", "stingray", "marine sting", "ocean", "beach", "venom", "tentacles"]
+  },
+  {
+    "id": 51,
+    "title": "Chemical Burn Emergency",
+    "category": "Burns",
+    "emergency": "Critical",
+    "estimatedTime": "20+ minutes flushing",
+    "steps": [
+      "Remove person from chemical source immediately",
+      "Call 108 and identify the chemical if possible",
+      "Flush affected area with large amounts of water for 20+ minutes",
+      "Remove contaminated clothing while flushing",
+      "Do not neutralize chemicals unless specifically instructed",
+      "Protect yourself from chemical exposure",
+      "Continue flushing during transport if possible",
+      "Save chemical container for medical team information"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Chemical+Burn+Emergency+first+aid+guide",
+    "warnings": [
+      "Flush immediately and continuously",
+      "Don't neutralize",
+      "Protect yourself from exposure"
+    ],
+    "keywords": ["chemical burn", "acid burn", "alkali burn", "splash", "corrosive", "flush"]
+  },
+  {
+    "id": 52,
+    "title": "Testicular Trauma",
+    "category": "Trauma",
+    "emergency": "High",
+    "estimatedTime": "Immediate care",
+    "steps": [
+      "Have person lie down immediately",
+      "Apply ice wrapped in cloth to reduce swelling",
+      "Support testicles with rolled towel underneath",
+      "Give over-the-counter pain medication if available",
+      "Monitor for signs of shock",
+      "Seek immediate medical attention",
+      "Do not apply heat or direct ice",
+      "Watch for increasing pain or swelling"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Testicular+Trauma+first+aid+guide",
+    "warnings": [
+      "Immediate medical attention needed",
+      "Ice, don't heat",
+      "Can cause permanent damage"
+    ],
+    "keywords": ["testicular trauma", "groin injury", "hit in testicles", "scrotum pain", "torsion"]
+  },
+  {
+    "id": 53,
+    "title": "Tension Pneumothorax",
+    "category": "Respiratory",
+    "emergency": "Critical",
+    "estimatedTime": "Life-threatening emergency",
+    "steps": [
+      "Call 108 immediately - this is life-threatening",
+      "Recognize signs: severe shortness of breath, chest pain, rapid pulse",
+      "Position person sitting upright if conscious",
+      "Do not lay person flat",
+      "Prepare for immediate transport to hospital",
+      "Monitor breathing and pulse continuously",
+      "Be prepared to perform CPR if person loses consciousness",
+      "This requires immediate medical decompression"
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Tension+Pneumothorax+first+aid+guide",
+    "warnings": [
+      "Life-threatening condition",
+      "Immediate hospital needed",
+      "Don't delay transport"
+    ],
+    "keywords": ["tension pneumothorax", "collapsed lung", "chest injury", "shortness of breath", "tracheal deviation"]
+  },
+  {
+    "id": 54,
+    "title": "Road Accident Response",
+    "category": "Trauma",
+    "emergency": "Critical",
+    "estimatedTime": "Until help arrives",
+    "steps": [
+      "Ensure scene safety first. Check for traffic, fire, or other hazards.",
+      "Call 108 for an ambulance and 100 for police immediately.",
+      "Do not move an injured person unless they are in immediate danger (e.g., from fire).",
+      "Check for consciousness, breathing, and pulse.",
+      "If not breathing, begin CPR if you are trained.",
+      "Control any severe bleeding by applying direct pressure with a clean cloth.",
+      "Keep the person calm and still, especially if a spinal injury is suspected.",
+      "Cover them with a blanket to keep them warm and prevent shock."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Road+Accident+Response+first+aid+guide",
+    "warnings": [
+      "Your safety is the top priority. Do not enter an unsafe scene.",
+      "Assume a spinal injury if there is head trauma or the person is unconscious.",
+      "Never remove a helmet from a motorcyclist unless necessary to clear their airway."
+    ],
+    "keywords": ["road accident", "car crash", "motorcycle accident", "traffic collision", "trauma", "injury"]
+  },
+  {
+    "id": 55,
+    "title": "Blood Vomiting (Hematemesis)",
+    "category": "Medical",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate medical care",
+    "steps": [
+      "Call 108 immediately. This is a medical emergency.",
+      "Have the person sit down or lie on their side to prevent choking on vomit.",
+      "Do not give any food, water, or medication by mouth.",
+      "Try to estimate the amount of blood lost.",
+      "Note the color of the blood (bright red, dark red, or coffee-ground like).",
+      "Monitor their breathing, pulse, and level of consciousness.",
+      "Keep the person calm and warm to prevent shock.",
+      "Be prepared to perform CPR if they become unconscious and stop breathing."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Blood+Vomiting+first+aid",
+    "warnings": [
+      "Vomiting blood can be a sign of serious internal bleeding.",
+      "Do not delay in seeking emergency medical help.",
+      "Do not leave the person alone."
+    ],
+    "keywords": ["blood vomiting", "hematemesis", "vomit blood", "coffee ground", "internal bleeding", "ulcer"]
+  },
+  {
+    "id": 56,
+    "title": "Severe Stomach Pain",
+    "category": "Medical",
+    "emergency": "High",
+    "estimatedTime": "Immediate evaluation",
+    "steps": [
+      "Call 108 if pain is sudden, severe, or accompanied by other serious symptoms.",
+      "Help the person find a comfortable position, often lying down with knees bent.",
+      "Do not give any food, water, or pain medication.",
+      "Ask about the location, type (sharp, dull, cramping), and duration of the pain.",
+      "Check for other symptoms like fever, vomiting, bloating, or bloody stools.",
+      "Place a warm compress on the abdomen if it provides comfort, but avoid high heat.",
+      "Monitor for signs of shock (pale, cool skin, rapid pulse, confusion).",
+      "Seek immediate medical attention, especially if pain follows an injury."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Severe+Abdominal+Pain+first+aid",
+    "warnings": [
+      "Do not give laxatives or induce vomiting.",
+      "Pain medication can mask symptoms, delaying diagnosis. Avoid giving it.",
+      "Sudden, severe pain could be appendicitis, a blockage, or other serious issue."
+    ],
+    "keywords": ["stomach pain", "abdominal pain", "belly ache", "cramps", "appendicitis", "sharp pain"]
+  },
+  {
+    "id": 57,
+    "title": "Menstrual Cramps (Dysmenorrhea)",
+    "category": "Women's Health",
+    "emergency": "Low",
+    "estimatedTime": "30-60 minutes for relief",
+    "steps": [
+      "Apply a heating pad or hot water bottle to the lower abdomen or back.",
+      "Take an over-the-counter pain reliever like Ibuprofen or Mefenamic acid, if not allergic.",
+      "Lie down with knees bent or in a fetal position to relieve pressure.",
+      "Engage in light exercise like walking or stretching.",
+      "Drink warm beverages like herbal tea (ginger, chamomile).",
+      "Gently massage the lower abdomen in a circular motion.",
+      "Avoid caffeine and salty foods which can cause bloating.",
+      "Seek medical advice if pain is severe, new, or doesn't respond to treatment."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Menstrual+Cramp+Relief",
+    "warnings": [
+      "Severe or debilitating pain is not normal and should be evaluated by a doctor.",
+      "If accompanied by high fever or fainting, seek immediate medical help."
+    ],
+    "keywords": ["menstrual cramps", "period pain", "dysmenorrhea", "girls problems", "stomach pain", "monthly cycle"]
+  },
+  {
+    "id": 58,
+    "title": "Painful Urination (UTI Symptoms)",
+    "category": "Medical",
+    "emergency": "Medium",
+    "estimatedTime": "Requires medical diagnosis",
+    "steps": [
+      "Encourage drinking plenty of water to help flush out bacteria.",
+      "Avoid coffee, alcohol, and spicy foods which can irritate the bladder.",
+      "Apply a warm heating pad to the abdomen to ease bladder pressure or discomfort.",
+      "Urinate frequently and do not hold it in.",
+      "Wear loose-fitting cotton underwear and clothing.",
+      "Over-the-counter urinary pain relievers can provide temporary relief.",
+      "Schedule an appointment with a doctor for diagnosis and antibiotics.",
+      "Note any other symptoms like fever, back pain, or cloudy/bloody urine."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=UTI+symptoms+and+relief",
+    "warnings": [
+      "Untreated UTIs can lead to serious kidney infections.",
+      "Seek immediate medical care if you have high fever, back/side pain, or vomiting.",
+      "These steps provide relief but do not cure the infection; a doctor's visit is necessary."
+    ],
+    "keywords": ["painful urination", "uti", "urinary tract infection", "burning sensation", "bladder infection", "urine pain"]
+  },
+  {
+    "id": 59,
+    "title": "Fever Management",
+    "category": "Medical",
+    "emergency": "Low",
+    "estimatedTime": "Ongoing",
+    "steps": [
+      "Monitor temperature with a thermometer.",
+      "Encourage rest and sleep to help the body fight infection.",
+      "Offer plenty of fluids like water, juice, or broth to prevent dehydration.",
+      "Use a lukewarm sponge bath or cool compresses on the forehead.",
+      "Dress the person in light clothing and use a light blanket.",
+      "Give over-the-counter fever reducers like Paracetamol or Ibuprofen as directed.",
+      "Do not use cold baths, ice, or alcohol rubs.",
+      "Seek medical help if fever is very high (above 103°F/39.4°C), lasts more than 3 days, or is accompanied by severe symptoms."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Fever+Management+first+aid",
+    "warnings": [
+      "Never give Aspirin to children or teenagers due to the risk of Reye's syndrome.",
+      "A fever with a stiff neck, severe headache, or confusion is a medical emergency."
+    ],
+    "keywords": ["fever", "high temperature", "pyrexia", "paracetamol", "ibuprofen", "infection"]
+  },
+  {
+    "id": 60,
+    "title": "Food Poisoning",
+    "category": "Digestive",
+    "emergency": "Medium",
+    "estimatedTime": "24-48 hours",
+    "steps": [
+      "Let the stomach settle. Avoid eating or drinking for a few hours.",
+      "Begin rehydrating by sipping small amounts of water or an oral rehydration solution (ORS).",
+      "Gradually reintroduce bland, easy-to-digest foods (BRAT diet: bananas, rice, applesauce, toast).",
+      "Avoid dairy, caffeine, alcohol, and fatty or highly seasoned foods.",
+      "Get plenty of rest.",
+      "Do not take anti-diarrhea medication without a doctor's advice, as it can trap bacteria in the system.",
+      "Seek medical attention if symptoms are severe, include bloody vomit/stools, high fever, or signs of dehydration."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Food+Poisoning+first+aid",
+    "warnings": [
+      "Dehydration is the most common complication. Watch for signs like dry mouth and decreased urination.",
+      "Botulism and certain other types of food poisoning can be life-threatening."
+    ],
+    "keywords": ["food poisoning", "vomiting", "diarrhea", "stomach cramps", "nausea", "contaminated food"]
+  },
+  {
+    "id": 61,
+    "title": "Dehydration",
+    "category": "Environmental",
+    "emergency": "Medium",
+    "estimatedTime": "Ongoing",
+    "steps": [
+      "Move the person to a cool place and have them rest.",
+      "For mild dehydration, encourage sipping water or an oral rehydration solution (ORS).",
+      "Avoid sugary drinks, caffeine, and alcohol.",
+      "Offer salty snacks like crackers to help with electrolyte replacement.",
+      "Cool the skin with wet cloths or a spray bottle.",
+      "Monitor for improvement. Symptoms include thirst, dry mouth, and dark urine.",
+      "Seek immediate medical help for severe dehydration (confusion, fainting, lack of urination, rapid heartbeat)."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Dehydration+first+aid",
+    "warnings": [
+      "Severe dehydration is a medical emergency.",
+      "Infants and the elderly are at higher risk and should be monitored closely."
+    ],
+    "keywords": ["dehydration", "thirsty", "dry mouth", "dizzy", "lack of water", "ors"]
+  },
+  {
+    "id": 62,
+    "title": "Sprains and Strains (RICE)",
+    "category": "Fractures",
+    "emergency": "Low",
+    "estimatedTime": "First 24-48 hours",
+    "steps": [
+      "Rest: Stop activity and rest the injured area.",
+      "Ice: Apply an ice pack wrapped in a towel for 15-20 minutes every 2-3 hours.",
+      "Compression: Use an elastic compression bandage to limit swelling. Don't wrap too tightly.",
+      "Elevation: Keep the injured limb elevated above the level of the heart.",
+      "Take over-the-counter pain relievers like Ibuprofen if needed.",
+      "After 48-72 hours, gentle movement can be started.",
+      "Seek medical advice if you can't bear weight on the injury, or if pain is severe."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=RICE+method+first+aid",
+    "warnings": [
+      "Do not apply ice directly to the skin.",
+      "If you hear a 'pop' or the joint looks deformed, it may be a fracture or dislocation. Seek medical help."
+    ],
+    "keywords": ["sprain", "strain", "rice", "rest ice compression elevation", "ankle", "wrist", "muscle pull"]
+  },
+  {
+    "id": 63,
+    "title": "Minor Cuts and Scrapes",
+    "category": "Trauma",
+    "emergency": "Low",
+    "estimatedTime": "5-10 minutes",
+    "steps": [
+      "Wash your hands thoroughly with soap and water.",
+      "Apply gentle pressure with a clean cloth to stop any bleeding.",
+      "Rinse the wound with clean water to remove dirt and debris.",
+      "Gently wash around the wound with soap, but try not to get soap in the wound.",
+      "Apply a thin layer of antibiotic ointment (like Neosporin).",
+      "Cover the wound with a sterile bandage or dressing.",
+      "Change the dressing daily or if it becomes wet or dirty.",
+      "Watch for signs of infection (redness, swelling, pus, increased pain)."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Minor+Cuts+and+Scrapes+first+aid",
+    "warnings": [
+      "Seek medical attention if the cut is deep, bleeding won't stop, or it's from an animal/human bite.",
+      "Ensure your tetanus shot is up to date for any puncture wound."
+    ],
+    "keywords": ["cuts", "scrapes", "wound", "abrasion", "laceration", "bleeding", "bandage"]
+  },
+  {
+    "id": 64,
+    "title": "Object in the Eye",
+    "category": "Injuries",
+    "emergency": "Medium",
+    "estimatedTime": "5-15 minutes",
+    "steps": [
+      "Wash your hands before touching the eye area.",
+      "Do NOT rub the eye.",
+      "Try to flush the object out with a gentle stream of clean, lukewarm water.",
+      "Use an eyecup or a small, clean glass, resting the rim on the bone at the base of the eye socket.",
+      "You can also have the person get in the shower and aim a gentle stream of water on the forehead over the affected eye.",
+      "If the object is visible on the white of the eye, you can try to gently touch it with a moist cotton swab.",
+      "If the object is embedded or on the colored part of the eye (iris), do not touch it. Seek immediate medical help.",
+      "Cover the eye with a loose bandage or eye patch after flushing to let it rest."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Object+in+the+Eye+first+aid",
+    "warnings": [
+      "Never try to remove an object that is embedded in the eyeball.",
+      "Do not use tweezers or any other hard instrument.",
+      "Seek medical help if you can't remove the object or if pain/redness persists."
+    ],
+    "keywords": ["object in eye", "something in eye", "dust", "eyelash", "foreign body", "flush eye"]
+  },
+  {
+    "id": 65,
+    "title": "Object in the Ear",
+    "category": "Injuries",
+    "emergency": "Medium",
+    "estimatedTime": "Requires medical evaluation",
+    "steps": [
+      "Do not probe the ear with a cotton swab, pin, or any other tool. This can push the object deeper.",
+      "Tilt the person's head to the affected side and gently shake it to see if the object falls out.",
+      "If the object is visible and can be grasped easily with tweezers, you may try to remove it. Do not attempt if the person (especially a child) won't stay still.",
+      "For an insect, you can try pouring a small amount of warm (not hot) mineral oil or baby oil into the ear. This will often kill the insect and it may float out.",
+      "Do not use oil to remove any other type of object.",
+      "Do not flush the ear with water if it could be a bean or a seed, as it may swell.",
+      "Seek medical attention if you cannot easily remove the object."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Object+in+the+Ear+first+aid",
+    "warnings": [
+      "Never poke at an object in the ear canal.",
+      "Do not use flushing if there is any pain, discharge, or blood, as the eardrum may be perforated.",
+      "A doctor has special tools to remove objects safely."
+    ],
+    "keywords": ["object in ear", "something in ear", "insect in ear", "bead", "foreign body"]
+  },
+  {
+    "id": 66,
+    "title": "Object in the Nose",
+    "category": "Injuries",
+    "emergency": "Medium",
+    "estimatedTime": "Requires medical evaluation",
+    "steps": [
+      "Do not probe the nose with tweezers or other tools, as this can push the object further in.",
+      "Have the person breathe through their mouth.",
+      "Try having the person gently blow their nose while pressing the unaffected nostril closed.",
+      "Do not blow hard or repeatedly.",
+      "If the object is visible and you can easily grasp it with tweezers, you may attempt removal, but be very careful.",
+      "If the object cannot be removed easily, seek immediate medical attention.",
+      "Do not try to inhale sharply to dislodge the object."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Object+in+the+Nose+first+aid",
+    "warnings": [
+      "Button batteries are a medical emergency as they can cause severe burns quickly. Go to the ER immediately.",
+      "Do not try to remove an object you cannot see.",
+      "A doctor can remove the object safely with proper tools."
+    ],
+    "keywords": ["object in nose", "something in nose", "bead", "foreign body", "stuck"]
+  },
+  {
+    "id": 67,
+    "title": "Frostbite",
+    "category": "Environmental",
+    "emergency": "High",
+    "estimatedTime": "Gradual rewarming",
+    "steps": [
+      "Move the person to a warm place immediately.",
+      "Remove any wet clothing and constricting items like rings.",
+      "Do not rub the frostbitten area, as this can cause more damage.",
+      "Immerse the affected area in warm (not hot) water—around 104-107°F (40-42°C) for 20-30 minutes.",
+      "Do not use direct heat like a fire or heating pad.",
+      "If warm water is not available, use body heat (e.g., placing hands in armpits).",
+      "Wrap the area in dry, sterile dressings, separating fingers and toes if they are affected.",
+      "Seek immediate medical attention. Do not re-warm if there is a chance of refreezing."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Frostbite+first+aid",
+    "warnings": [
+      "Do not re-warm if the area might refreeze before getting medical help.",
+      "Do not rub or massage the affected area.",
+      "Rewarming can be very painful; the person will need medical care."
+    ],
+    "keywords": ["frostbite", "frozen", "cold injury", "numbness", "white skin", "rewarming"]
+  },
+  {
+    "id": 68,
+    "title": "Heat Cramps",
+    "category": "Environmental",
+    "emergency": "Low",
+    "estimatedTime": "30-60 minutes",
+    "steps": [
+      "Stop all activity and move to a cool, shaded place.",
+      "Drink water or a sports drink containing electrolytes.",
+      "Gently stretch and massage the cramping muscles.",
+      "Do not resume strenuous activity for several hours after cramps subside.",
+      "Apply a cool, wet cloth to the skin.",
+      "Rest in a comfortable position.",
+      "Monitor the person. If cramps don't improve or other symptoms develop (dizziness, nausea), seek medical help as it could be progressing to heat exhaustion."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Heat+Cramps+first+aid",
+    "warnings": [
+      "Heat cramps can be the first sign of more serious heat-related illness.",
+      "Avoid salt tablets, as they can cause stomach upset.",
+      "If the person has heart problems or is on a low-sodium diet, seek medical advice before giving sports drinks."
+    ],
+    "keywords": ["heat cramps", "muscle cramps", "hot weather", "exercise", "electrolytes"]
+  },
+  {
+    "id": 69,
+    "title": "Puncture Wounds",
+    "category": "Trauma",
+    "emergency": "Medium",
+    "estimatedTime": "10-15 minutes",
+    "steps": [
+      "Stop any bleeding by applying gentle pressure with a clean cloth.",
+      "Wash your hands thoroughly before treating the wound.",
+      "Rinse the wound with clean water for 5-10 minutes to flush out debris.",
+      "Do not try to dig out deeply embedded debris. Let a doctor handle it.",
+      "Gently clean the area around the wound with soap and water.",
+      "Apply an antibiotic ointment and cover with a sterile bandage.",
+      "Seek medical attention, especially for deep punctures or if the object was dirty (e.g., a nail), to get a tetanus shot.",
+      "Watch for signs of infection like redness, swelling, pus, or increased pain."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Puncture+Wound+first+aid",
+    "warnings": [
+      "Puncture wounds carry a high risk of infection and tetanus.",
+      "Always see a doctor for deep punctures or wounds from rusty/dirty objects.",
+      "Do not close the wound with tape, as this can trap bacteria."
+    ],
+    "keywords": ["puncture wound", "nail", "step on nail", "deep cut", "tetanus"]
+  },
+  {
+    "id": 70,
+    "title": "Blister Care",
+    "category": "Skin",
+    "emergency": "Low",
+    "estimatedTime": "5-10 minutes",
+    "steps": [
+      "If the blister is small and not painful, leave it intact. The skin provides a natural barrier to infection.",
+      "Cover the blister with a loose bandage or a special blister plaster (moleskin).",
+      "If the blister is large, painful, or likely to burst, you can drain it.",
+      "To drain: wash your hands, sterilize a needle with rubbing alcohol, and make a small puncture at the edge of the blister.",
+      "Gently press out the fluid. Do not remove the overlying skin.",
+      "Apply an antibiotic ointment and cover with a sterile bandage.",
+      "Change the bandage daily and watch for signs of infection (pus, redness, warmth)."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Blister+Care+first+aid",
+    "warnings": [
+      "Do not drain a blister if you are diabetic or have poor circulation.",
+      "The overlying skin is the best protection against infection; do not remove it.",
+      "Seek medical care if you see signs of infection."
+    ],
+    "keywords": ["blister", "friction", "burn", "fluid filled", "popping blister"]
+  },
+  {
+    "id": 71,
+    "title": "Splinter Removal",
+    "category": "Injuries",
+    "emergency": "Low",
+    "estimatedTime": "5-10 minutes",
+    "steps": [
+      "Wash your hands and the area around the splinter with soap and water.",
+      "Sterilize a pair of tweezers and a needle with rubbing alcohol.",
+      "If part of the splinter is sticking out, use the tweezers to grasp it and pull it out in the same direction it went in.",
+      "If the splinter is fully under the skin, use the sterilized needle to gently break the skin over the splinter.",
+      "Once the tip is exposed, use the tweezers to pull it out.",
+      "After removal, wash the area again, apply antibiotic ointment, and cover with a bandage.",
+      "If you can't remove the splinter completely, seek medical help."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Splinter+Removal+first+aid",
+    "warnings": [
+      "Do not dig for a splinter, as this can cause more injury and infection.",
+      "Seek medical help for splinters that are large, deep, under a fingernail, or in the eye.",
+      "Ensure your tetanus shot is up to date."
+    ],
+    "keywords": ["splinter", "wood", "thorn", "remove splinter", "tweezers"]
+  },
+  {
+    "id": 72,
+    "title": "Tick Removal",
+    "category": "Bite/Sting",
+    "emergency": "Low",
+    "estimatedTime": "5 minutes",
+    "steps": [
+      "Use fine-tipped tweezers to grasp the tick as close to the skin's surface as possible.",
+      "Pull upward with steady, even pressure. Do not twist or jerk the tick; this can cause the mouth-parts to break off and remain in the skin.",
+      "If mouth-parts remain, try to remove them with clean tweezers. If you can't, leave them alone and let the skin heal.",
+      "After removing the tick, thoroughly clean the bite area and your hands with rubbing alcohol or soap and water.",
+      "Dispose of the live tick by putting it in alcohol, placing it in a sealed bag/container, or flushing it down the toilet.",
+      "Do not crush a tick with your fingers.",
+      "Monitor the bite area for several weeks for any rash (especially a 'bulls-eye' rash) or flu-like symptoms and see a doctor if they appear."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Tick+Removal+first+aid",
+    "warnings": [
+      "Do not use 'folk remedies' like petroleum jelly, a hot match, or nail polish to remove a tick.",
+      "The goal is to remove the tick as quickly as possible without causing it to regurgitate into the wound.",
+      "A bulls-eye rash is a sign of Lyme disease and requires immediate medical attention."
+    ],
+    "keywords": ["tick", "tick bite", "lyme disease", "remove tick", "tweezers", "bulls-eye rash"]
+  },
+  {
+    "id": 73,
+    "title": "Spider Bite",
+    "category": "Bite/Sting",
+    "emergency": "Medium",
+    "estimatedTime": "10-15 minutes",
+    "steps": [
+      "Stay calm. Most spider bites are harmless.",
+      "Wash the bite area with soap and water.",
+      "Apply a cool compress or ice pack wrapped in a cloth to the bite to reduce pain and swelling.",
+      "Elevate the area if possible.",
+      "Take an over-the-counter pain reliever like paracetamol or ibuprofen if needed.",
+      "Take an antihistamine to help with itching.",
+      "Seek immediate medical attention if you suspect a bite from a dangerous spider (e.g., black widow, brown recluse) or if the person develops severe pain, abdominal cramping, or a growing ulcer at the bite site.",
+      "If possible and safe, try to identify the spider for medical professionals."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Spider+Bite+first+aid",
+    "warnings": [
+      "Do not apply a tourniquet.",
+      "Watch for signs of an allergic reaction, such as difficulty breathing or swelling of the face and throat.",
+      "Bites from venomous spiders are a medical emergency."
+    ],
+    "keywords": ["spider bite", "black widow", "brown recluse", "venomous", "insect bite"]
+  },
+  {
+    "id": 74,
+    "title": "Toothache",
+    "category": "Dental",
+    "emergency": "Low",
+    "estimatedTime": "5-10 minutes for temporary relief",
+    "steps": [
+      "Rinse the mouth with warm salt water (1/2 teaspoon of salt in 8 ounces of water).",
+      "Gently use dental floss to remove any food particles trapped between teeth.",
+      "Take an over-the-counter pain reliever like ibuprofen or paracetamol. Do not place aspirin directly on the gums.",
+      "Apply a cold compress to the outside of your cheek to reduce swelling.",
+      "A small amount of clove oil on a cotton swab can be applied to the area for temporary relief.",
+      "Avoid very hot, cold, or sweet foods.",
+      "Schedule an appointment with a dentist as soon as possible."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Toothache+first+aid",
+    "warnings": [
+      "A toothache accompanied by fever, swelling, or trouble breathing/swallowing is a medical emergency.",
+      "These are temporary measures. The underlying cause must be treated by a dentist.",
+      "Do not put aspirin or other painkillers directly against the gums near the aching tooth as it may burn the gum tissue."
+    ],
+    "keywords": ["toothache", "dental pain", "cavity", "tooth pain", "clove oil", "abscess"]
+  },
+  {
+    "id": 75,
+    "title": "Dehydration (Severe)",
+    "category": "Environmental",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate medical care",
+    "steps": [
+      "Call 108 immediately. Severe dehydration is a life-threatening emergency.",
+      "Recognize symptoms: confusion, fainting, lack of urination, rapid heartbeat, rapid breathing, sunken eyes, shock.",
+      "While waiting for help, move the person to a cool place.",
+      "Have them lie down with their feet elevated.",
+      "If they are conscious and able to swallow, offer small, frequent sips of an oral rehydration solution (ORS) or water.",
+      "Do not give large amounts of fluid at once, as this can cause vomiting.",
+      "Do not give sugary drinks, caffeine, or alcohol.",
+      "Be prepared for CPR if the person becomes unconscious and stops breathing."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Severe+Dehydration+first+aid",
+    "warnings": [
+      "Severe dehydration requires intravenous (IV) fluids and medical supervision.",
+      "Do not delay calling for emergency help.",
+      "Infants, children, and the elderly are at very high risk."
+    ],
+    "keywords": ["severe dehydration", "unconscious", "shock", "no urine", "iv fluids", "heat stroke"]
+  },
+  {
+    "id": 76,
+    "title": "Asthma Attack (Mild/Moderate)",
+    "category": "Respiratory",
+    "emergency": "Medium",
+    "estimatedTime": "5-15 minutes",
+    "steps": [
+      "Help the person sit upright in a comfortable position. Do not let them lie down.",
+      "Stay calm and reassure the person.",
+      "Help them use their reliever inhaler (usually blue).",
+      "A common regimen is 1 puff every 30-60 seconds, up to a maximum of 10 puffs.",
+      "If a spacer is available, use it, as it helps the medicine get into the lungs more effectively.",
+      "Loosen any tight clothing around the neck.",
+      "If symptoms do not improve after 10 puffs, or if the person is getting worse, call 108 for an ambulance.",
+      "Stay with the person until they are breathing easier or help arrives."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Asthma+Attack+first+aid",
+    "warnings": [
+      "If the person cannot speak, is turning blue, or is becoming exhausted, it is a severe attack. Call 108 immediately.",
+      "Do not leave the person alone.",
+      "Know the person's asthma action plan if they have one."
+    ],
+    "keywords": ["asthma attack", "wheezing", "inhaler", "can't breathe", "respiratory", "albuterol", "salbutamol"]
+  },
+  {
+    "id": 77,
+    "title": "Allergic Reaction (Mild)",
+    "category": "Allergic",
+    "emergency": "Low",
+    "estimatedTime": "30-60 minutes for relief",
+    "steps": [
+      "Identify and remove the allergen if possible.",
+      "For skin reactions (hives, rash), apply a cool compress and calamine lotion.",
+      "Give an over-the-counter oral antihistamine (like Cetirizine or Loratadine) if the person is able to swallow.",
+      "Encourage the person to rest and avoid scratching.",
+      "Monitor the person closely for any signs of a worsening reaction (e.g., swelling of the lips/tongue, difficulty breathing).",
+      "If symptoms worsen or involve breathing, call 108 immediately as it may be progressing to anaphylaxis."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Mild+Allergic+Reaction+first+aid",
+    "warnings": [
+      "Even a mild reaction can escalate into a severe one (anaphylaxis) quickly.",
+      "If the person has a known severe allergy and an epinephrine auto-injector, be prepared to use it.",
+      "If there is any swelling of the face, lips, or tongue, or any difficulty breathing, treat it as a severe reaction and call 108."
+    ],
+    "keywords": ["mild allergy", "hives", "rash", "itching", "antihistamine", "allergic"]
+  },
+  {
+    "id": 78,
+    "title": "Gallbladder Attack",
+    "category": "Digestive",
+    "emergency": "High",
+    "estimatedTime": "Requires medical evaluation",
+    "steps": [
+      "Recognize symptoms: Sudden, intense pain in the upper right abdomen, back pain between shoulder blades, nausea, vomiting.",
+      "Seek immediate medical attention, especially if pain is severe or lasts more than a few hours. Call 108 if needed.",
+      "While waiting for medical help, have the person rest in a comfortable position.",
+      "Do not give any food or drink, as this can worsen the attack.",
+      "Do not give pain medication unless advised by a doctor, as it can mask symptoms.",
+      "A warm compress on the abdomen may provide some comfort.",
+      "Note the time the pain started and any other symptoms."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Gallbladder+Attack+first+aid",
+    "warnings": [
+      "This is not a condition to be managed at home. Medical evaluation is necessary to rule out complications.",
+      "Pain can be similar to a heart attack; if in doubt, call 108.",
+      "Fever, chills, or yellowing of the skin/eyes (jaundice) are signs of a serious complication and require immediate ER visit."
+    ],
+    "keywords": ["gallbladder attack", "gallstones", "upper right abdominal pain", "cholecystitis", "fatty food"]
+  },
+  {
+    "id": 79,
+    "title": "Kidney Stone Pain",
+    "category": "Urological",
+    "emergency": "High",
+    "estimatedTime": "Requires medical evaluation",
+    "steps": [
+      "Recognize symptoms: Severe, sharp pain in the side and back, below the ribs, that may radiate to the lower abdomen and groin. Pain comes in waves.",
+      "Seek immediate medical care. The pain can be excruciating and complications can occur. Call 108 if pain is unbearable.",
+      "While waiting for care, encourage the person to drink plenty of water if they can tolerate it.",
+      "Take an over-the-counter pain reliever like ibuprofen if approved by a doctor.",
+      "A warm bath or heating pad on the affected area may help soothe the muscles.",
+      "Try to find a comfortable position; walking around may help.",
+      "If a stone is passed, try to save it for medical analysis."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Kidney+Stone+Pain+first+aid",
+    "warnings": [
+      "Seek immediate medical care if pain is accompanied by fever, chills, vomiting, or difficulty passing urine.",
+      "The pain can be severe enough to cause fainting or shock.",
+      "Do not self-diagnose. This pain can mimic other serious conditions."
+    ],
+    "keywords": ["kidney stone", "flank pain", "severe back pain", "blood in urine", "renal colic"]
+  },
+  {
+    "id": 80,
+    "title": "Appendicitis Symptoms",
+    "category": "Digestive",
+    "emergency": "Critical",
+    "estimatedTime": "Immediate medical care",
+    "steps": [
+      "Recognize symptoms: Pain often starts near the belly button and moves to the lower right abdomen, becoming sharp and constant. Worsens with coughing or movement. Loss of appetite, nausea, vomiting, and low-grade fever.",
+      "Seek immediate medical attention. Go to the emergency room. This is a surgical emergency.",
+      "Do not give the person any food, drink, or medication (especially pain relievers, laxatives, or antacids).",
+      "Have the person lie down and stay as still as possible to minimize pain.",
+      "Do not apply a heating pad, as it can cause an inflamed appendix to rupture.",
+      "Monitor for signs of rupture, such as a sudden relief of pain followed by a rapid worsening."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Appendicitis+Symptoms+first+aid",
+    "warnings": [
+      "A ruptured appendix is life-threatening. Do not delay seeking medical care.",
+      "Do not eat, drink, or take any medication.",
+      "This cannot be treated at home and requires surgery."
+    ],
+    "keywords": ["appendicitis", "lower right abdominal pain", "appendix", "rebound tenderness", "nausea"]
+  },
+  {
+    "id": 81,
+    "title": "Gastroenteritis (Stomach Flu)",
+    "category": "Digestive",
+    "emergency": "Low",
+    "estimatedTime": "1-3 days",
+    "steps": [
+      "Focus on preventing dehydration. Sip small amounts of clear fluids (water, broth, oral rehydration solution) frequently.",
+      "Let the stomach rest. Avoid solid food for a few hours.",
+      "Gradually reintroduce bland, easy-to-digest foods (BRAT diet: Bananas, Rice, Applesauce, Toast).",
+      "Avoid dairy, caffeine, alcohol, and fatty or spicy foods.",
+      "Get plenty of rest to allow the body to recover.",
+      "Wash hands frequently to prevent spreading the illness.",
+      "Seek medical help for signs of severe dehydration, high fever, bloody diarrhea, or if symptoms last more than a few days."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Gastroenteritis+Stomach+Flu+first+aid",
+    "warnings": [
+      "Dehydration is the biggest risk, especially for children and the elderly.",
+      "Do not take anti-diarrhea medication without a doctor's advice, as it can sometimes prolong the illness.",
+      "This is usually viral and does not respond to antibiotics."
+    ],
+    "keywords": ["gastroenteritis", "stomach flu", "vomiting", "diarrhea", "brat diet", "dehydration"]
+  },
+  {
+    "id": 82,
+    "title": "Vertigo (Dizziness)",
+    "category": "Neurological",
+    "emergency": "Medium",
+    "estimatedTime": "Until symptoms subside",
+    "steps": [
+      "Immediately sit or lie down to prevent a fall.",
+      "If lying down, keep the head slightly elevated with pillows.",
+      "Move slowly and deliberately. Avoid sudden head movements.",
+      "Focus on a stationary object to help your brain reorient.",
+      "Drink water, as dehydration can cause dizziness.",
+      "Avoid bright lights, loud noises, and reading, which can worsen symptoms.",
+      "If it's a known condition like BPPV, try specific head maneuvers like the Epley maneuver (if trained).",
+      "Seek medical help if vertigo is new, severe, or accompanied by other symptoms like headache, double vision, or weakness."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Vertigo+Dizziness+first+aid",
+    "warnings": [
+      "Dizziness can be a symptom of a serious underlying condition like a stroke or heart attack.",
+      "Seek immediate medical care for vertigo accompanied by chest pain, severe headache, or neurological symptoms.",
+      "Do not drive or operate heavy machinery while experiencing vertigo."
+    ],
+    "keywords": ["vertigo", "dizziness", "spinning", "lightheaded", "epley maneuver", "bppv"]
+  },
+  {
+    "id": 83,
+    "title": "Panic Attack",
+    "category": "Mental Health",
+    "emergency": "Medium",
+    "estimatedTime": "5-20 minutes",
+    "steps": [
+      "Recognize the symptoms: racing heart, shortness of breath, chest tightness, feeling of dread. Reassure the person (or yourself) that it is a panic attack and it will pass.",
+      "Move to a quiet, safe space if possible.",
+      "Focus on breathing. Encourage slow, deep breaths: inhale for 4 seconds, hold for 4, exhale for 6.",
+      "Use grounding techniques. The 5-4-3-2-1 method: Name 5 things you can see, 4 things you can feel, 3 things you can hear, 2 things you can smell, and 1 thing you can taste.",
+      "Sip cool water.",
+      "Stay with the person and speak in a calm, reassuring voice. Do not dismiss their feelings.",
+      "Once the attack subsides, encourage them to rest."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Panic+Attack+first+aid",
+    "warnings": [
+      "Symptoms of a panic attack can mimic a heart attack. If there is any doubt, or if the person has a history of heart disease, call 108.",
+      "These are coping mechanisms, not a cure. Encourage professional help for recurring panic attacks.",
+      "Avoid telling the person to 'just calm down'."
+    ],
+    "keywords": ["panic attack", "anxiety attack", "hyperventilating", "racing heart", "grounding", "mental health"]
+  },
+  {
+    "id": 84,
+    "title": "Fainting (Syncope)",
+    "category": "General",
+    "emergency": "Medium",
+    "estimatedTime": "5-15 minutes",
+    "steps": [
+      "If you feel faint, lie down or sit with your head between your knees immediately.",
+      "If someone else faints, help them to the floor gently to prevent injury from a fall.",
+      "Check for breathing. If they are not breathing, call 108 and start CPR.",
+      "If they are breathing, position them on their back and elevate their legs about 12 inches to improve blood flow to the brain.",
+      "Loosen any tight clothing, belts, or collars.",
+      "As they regain consciousness, have them remain lying down for 10-15 minutes.",
+      "Check for any injuries sustained during the fall.",
+      "Seek medical attention, especially if fainting is recurrent, happens during exercise, or is accompanied by chest pain."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Fainting+Syncope+first+aid",
+    "warnings": [
+      "Fainting can be a sign of a serious medical condition.",
+      "Call 108 if the person doesn't regain consciousness within a minute, is pregnant, diabetic, or has chest pain.",
+      "Do not give an unconscious person anything to eat or drink."
+    ],
+    "keywords": ["fainting", "syncope", "passed out", "unconscious", "lightheaded", "dizzy"]
+  },
+  {
+    "id": 85,
+    "title": "Concussion",
+    "category": "Head Trauma",
+    "emergency": "High",
+    "estimatedTime": "Ongoing monitoring",
+    "steps": [
+      "Recognize symptoms: Headache, confusion, amnesia about the event, dizziness, nausea, sensitivity to light/noise.",
+      "Remove the person from any activity (especially sports) immediately.",
+      "Seek medical evaluation for any suspected concussion.",
+      "Apply a cold pack to the head to reduce swelling.",
+      "Encourage rest, both physical and mental (no screens, reading, or complex tasks).",
+      "Monitor for 'red flag' symptoms: worsening headache, repeated vomiting, seizures, slurred speech, extreme drowsiness. If these occur, go to the ER immediately.",
+      "Do not give any medication other than paracetamol unless advised by a doctor.",
+      "Do not allow the person to drive."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Concussion+first+aid",
+    "warnings": [
+      "Any loss of consciousness, even brief, requires an immediate trip to the emergency room.",
+      "Symptoms can appear hours or days after the injury.",
+      "Second impact syndrome (another head injury before the first has healed) can be fatal."
+    ],
+    "keywords": ["concussion", "head injury", "hit head", "trauma", "dizzy", "confused", "headache"]
+  },
+  {
+    "id": 86,
+    "title": "Dislocated Shoulder",
+    "category": "Fractures",
+    "emergency": "High",
+    "estimatedTime": "Requires medical care",
+    "steps": [
+      "Do NOT try to pop the shoulder back into place. This can cause severe damage to nerves, blood vessels, and ligaments.",
+      "Immobilize the arm in the position you find it. A sling and binder (a bandage wrapped around the arm and chest) can help.",
+      "Place a pillow or padding between the arm and the chest for comfort and support.",
+      "Apply a cold pack or ice wrapped in a cloth to the shoulder to reduce pain and swelling.",
+      "Seek immediate medical attention at an emergency room or urgent care center.",
+      "Monitor for signs of poor circulation, like numbness, tingling, or pale/blue fingers.",
+      "Give over-the-counter pain relievers if the person can take them."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Dislocated+Shoulder+first+aid",
+    "warnings": [
+      "Attempting to reduce a dislocation yourself can cause permanent damage.",
+      "Numbness or loss of pulse in the arm is a sign of a serious complication and requires an immediate ER visit.",
+      "This is an extremely painful injury."
+    ],
+    "keywords": ["dislocated shoulder", "dislocation", "popped out", "joint", "sling", "immobilize"]
+  },
+  {
+    "id": 87,
+    "title": "Knee Injury",
+    "category": "Fractures",
+    "emergency": "Medium",
+    "estimatedTime": "First 48 hours",
+    "steps": [
+      "Stop the activity immediately. Do not try to 'walk it off'.",
+      "Follow the RICE principle: Rest, Ice, Compression, Elevation.",
+      "Rest: Avoid putting weight on the injured knee.",
+      "Ice: Apply a cold pack for 15-20 minutes every 2-3 hours to reduce swelling.",
+      "Compression: Use an elastic bandage to wrap the knee, but not too tightly.",
+      "Elevation: Keep the knee elevated above the level of the heart as much as possible.",
+      "Take over-the-counter anti-inflammatory medication like ibuprofen if appropriate.",
+      "Seek medical attention if you heard a 'pop', the knee is unstable, you cannot bear weight, or the pain is severe."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Knee+Injury+first+aid",
+    "warnings": [
+      "A 'pop' sound at the time of injury can indicate a torn ligament (like an ACL) and requires immediate medical evaluation.",
+      "Do not apply heat in the first 48 hours as it can increase swelling.",
+      "Inability to bear weight is a sign of a serious injury."
+    ],
+    "keywords": ["knee injury", "acl", "ligament tear", "twisted knee", "rice", "sprain"]
+  },
+  {
+    "id": 88,
+    "title": "Ankle Sprain",
+    "category": "Fractures",
+    "emergency": "Low",
+    "estimatedTime": "First 48 hours",
+    "steps": [
+      "Follow the RICE principle: Rest, Ice, Compression, Elevation.",
+      "Rest: Stop activity and avoid putting weight on the ankle. Use crutches if necessary.",
+      "Ice: Apply a cold pack for 15-20 minutes every 2-3 hours.",
+      "Compression: Wrap the ankle with an elastic bandage, starting from the toes and moving up.",
+      "Elevation: Keep the ankle elevated above the heart level to reduce swelling.",
+      "Take over-the-counter pain relievers like ibuprofen or paracetamol.",
+      "After 48-72 hours, you can begin gentle range-of-motion exercises.",
+      "Seek medical help if you cannot bear weight, the pain is severe, or the ankle looks deformed."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Ankle+Sprain+first+aid",
+    "warnings": [
+      "If you heard a 'crack' or 'snap', or if the ankle is misshapen, it could be a fracture. Go to the ER.",
+      "Do not wrap the compression bandage too tightly, as it can cut off circulation.",
+      "Severe sprains require medical evaluation to rule out fractures or complete ligament tears."
+    ],
+    "keywords": ["ankle sprain", "twisted ankle", "rolled ankle", "rice", "ligament", "injury"]
+  },
+  {
+    "id": 89,
+    "title": "Wrist Sprain",
+    "category": "Fractures",
+    "emergency": "Low",
+    "estimatedTime": "First 48 hours",
+    "steps": [
+      "Follow the RICE principle: Rest, Ice, Compression, Elevation.",
+      "Rest: Avoid using the hand and wrist. A splint can help keep it still.",
+      "Ice: Apply a cold pack for 15-20 minutes every 2-3 hours.",
+      "Compression: Lightly wrap the wrist with an elastic bandage.",
+      "Elevation: Keep the wrist elevated above the heart.",
+      "Take over-the-counter pain relievers.",
+      "Remove rings or bracelets in case of swelling.",
+      "See a doctor if pain is severe, there is numbness, or you can't move your wrist, as it could be a fracture."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Wrist+Sprain+first+aid",
+    "warnings": [
+      "It can be difficult to distinguish a sprain from a fracture without an X-ray.",
+      "Numbness or tingling in the fingers can be a sign of nerve damage and requires medical attention.",
+      "If pain doesn't improve in a few days, see a doctor."
+    ],
+    "keywords": ["wrist sprain", "twisted wrist", "fall on wrist", "rice", "injury"]
+  },
+  {
+    "id": 90,
+    "title": "Muscle Cramps",
+    "category": "Muscle",
+    "emergency": "Low",
+    "estimatedTime": "5-15 minutes",
+    "steps": [
+      "Stop the activity that caused the cramp.",
+      "Gently stretch the cramped muscle. For a calf cramp, pull your toes toward your shin.",
+      "Gently massage the muscle.",
+      "Apply a heating pad to tight muscles or a cold pack to sore/tender muscles.",
+      "Drink water or a sports drink to rehydrate.",
+      "For leg cramps at night, try stretching before bed.",
+      "If cramps are severe, frequent, and not related to exercise, consult a doctor."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Muscle+Cramps+first+aid",
+    "warnings": [
+      "Severe or persistent cramps can sometimes be a sign of an underlying medical condition.",
+      "If the area is also red, swollen, and warm to the touch, it could be a blood clot (DVT), which is a medical emergency."
+    ],
+    "keywords": ["muscle cramps", "charley horse", "spasm", "leg cramp", "stretch"]
+  },
+  {
+    "id": 91,
+    "title": "Sunburn",
+    "category": "Burns",
+    "emergency": "Low",
+    "estimatedTime": "Ongoing",
+    "steps": [
+      "Get out of the sun immediately.",
+      "Take a cool bath or shower to soothe the skin.",
+      "Apply a moisturizer that contains aloe vera or soy to the sunburned skin.",
+      "Drink extra water to prevent dehydration.",
+      "Take an anti-inflammatory pain reliever like ibuprofen to help with discomfort and inflammation.",
+      "If blisters form, do not pop them. Let them heal.",
+      "Wear loose, soft, breathable clothing over the sunburn.",
+      "Seek medical help for severe sunburn with extensive blistering, high fever, or severe pain."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Sunburn+first+aid",
+    "warnings": [
+      "Do not use petroleum jelly, butter, or oil-based creams, as they can trap heat and make the burn worse.",
+      "Severe, blistering sunburn (sun poisoning) requires medical attention.",
+      "Protect your skin from the sun to prevent future burns and reduce skin cancer risk."
+    ],
+    "keywords": ["sunburn", "sun poisoning", "aloe vera", "red skin", "uv rays", "blisters"]
+  },
+  {
+    "id": 92,
+    "title": "Chemical Splash (Skin)",
+    "category": "Burns",
+    "emergency": "High",
+    "estimatedTime": "20+ minutes flushing",
+    "steps": [
+      "Immediately flush the skin with large amounts of cool, running water for at least 20 minutes.",
+      "While flushing, remove any clothing or jewelry that has the chemical on it.",
+      "If it's a dry chemical (like powder), brush it off the skin before flushing. Use gloves or a cloth to protect your hands.",
+      "After flushing, loosely cover the burn with a dry, sterile dressing or clean cloth.",
+      "Call Poison Control or 108 for further instructions, and identify the chemical if possible.",
+      "Monitor for signs of shock."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Chemical+Skin+Burn+first+aid",
+    "warnings": [
+      "Do not try to neutralize the chemical with an acid or alkali unless specifically instructed by a poison control expert.",
+      "Some chemicals react with water. Know the chemical if possible, but flushing is almost always the correct first step.",
+      "All chemical burns require medical evaluation."
+    ],
+    "keywords": ["chemical splash", "skin burn", "acid", "alkali", "corrosive", "flush"]
+  },
+  {
+    "id": 93,
+    "title": "Chemical Splash (Eye)",
+    "category": "Eye Trauma",
+    "emergency": "Critical",
+    "estimatedTime": "20+ minutes flushing",
+    "steps": [
+      "Immediately flush the eye with clean, lukewarm water for at least 20 minutes. Call 108 while you are flushing.",
+      "Use a shower, sink faucet, or eyewash station. Position the head so the affected eye is down and to the side to avoid washing the chemical into the other eye.",
+      "Hold the eyelid open to ensure water flows across the entire eyeball.",
+      "Remove contact lenses if they don't come out during flushing.",
+      "Do not rub the eye.",
+      "After flushing, cover the eye with a cool, moist cloth or a sterile bandage.",
+      "Go to the emergency room immediately, even if the eye feels better. Bring the chemical container if possible."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Chemical+Eye+Burn+first+aid",
+    "warnings": [
+      "Time is critical. Start flushing immediately, even before calling for help.",
+      "Do not try to neutralize the chemical with other substances.",
+      "All chemical eye injuries are medical emergencies and can cause permanent vision loss."
+    ],
+    "keywords": ["chemical in eye", "eye burn", "splash", "flush eye", "vision loss"]
+  },
+  {
+    "id": 94,
+    "title": "Bruises (Contusions)",
+    "category": "Injuries",
+    "emergency": "Low",
+    "estimatedTime": "First 24-48 hours",
+    "steps": [
+      "Rest the bruised area if possible.",
+      "Apply an ice pack wrapped in a towel for 15-20 minutes at a time.",
+      "Repeat icing several times a day for the first 1-2 days to reduce swelling.",
+      "If the bruise is on an arm or leg, elevate the limb above heart level to reduce swelling.",
+      "After 48 hours, you can apply a warm compress to increase blood flow and help healing.",
+      "Over-the-counter pain relievers like paracetamol can be used for pain.",
+      "Seek medical attention if the bruise is very large, extremely painful, or doesn't improve after two weeks."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Bruise+first+aid",
+    "warnings": [
+      "Do not apply ice directly to the skin.",
+      "Seek medical help if a bruise appears without a known injury, or if you notice signs of infection (pus, increased redness, fever)."
+    ],
+    "keywords": ["bruise", "contusion", "black and blue", "hematoma", "ice pack"]
+  },
+  {
+    "id": 95,
+    "title": "Croup (in Children)",
+    "category": "Pediatric",
+    "emergency": "Medium",
+    "estimatedTime": "15-30 minutes for initial relief",
+    "steps": [
+      "Recognize the signs: a harsh, barking cough, and a high-pitched noise when inhaling (stridor).",
+      "Stay calm and comfort the child, as crying can make breathing more difficult.",
+      "Take the child into a steamy bathroom for 15-20 minutes. Run a hot shower to create steam.",
+      "Alternatively, take the child outside into cool, moist night air for a few minutes.",
+      "Encourage the child to drink cool or warm fluids.",
+      "Keep the child in an upright position to make breathing easier.",
+      "Seek immediate medical attention if the child struggles to breathe, turns blue, or seems very agitated or lethargic."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Croup+in+children+first+aid",
+    "warnings": [
+      "Difficulty breathing is a medical emergency. Call 108.",
+      "Do not give cough medicine, as it is not effective for croup.",
+      "Fever may be present; manage with appropriate medication like paracetamol if needed."
+    ],
+    "keywords": ["croup", "barking cough", "stridor", "child", "pediatric", "steam", "breathing"]
+  },
+  {
+    "id": 96,
+    "title": "Febrile Seizures (in Children)",
+    "category": "Pediatric",
+    "emergency": "High",
+    "estimatedTime": "Usually < 5 minutes",
+    "steps": [
+      "Stay calm. Febrile seizures are common in young children and usually harmless.",
+      "Place the child on their side on a soft surface, like the floor or a bed.",
+      "Do not put anything in the child's mouth.",
+      "Do not restrain the child's movements.",
+      "Loosen any tight clothing around the head and neck.",
+      "Time the seizure. Most last only a minute or two.",
+      "After the seizure, comfort the child. They may be sleepy or confused.",
+      "Call 108 if the seizure lasts longer than 5 minutes, the child has trouble breathing, or turns blue."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Febrile+Seizure+first+aid",
+    "warnings": [
+      "Always seek medical evaluation after a child's first febrile seizure.",
+      "Do not try to lower the fever with a cold bath during the seizure.",
+      "A seizure lasting more than 5 minutes is a medical emergency."
+    ],
+    "keywords": ["febrile seizure", "fever fit", "child seizure", "convulsion", "pediatric"]
+  },
+  {
+    "id": 97,
+    "title": "Hypoglycemia (Low Blood Sugar)",
+    "category": "Diabetic",
+    "emergency": "High",
+    "estimatedTime": "15 minutes for initial response",
+    "steps": [
+      "Recognize symptoms: shakiness, sweating, confusion, rapid heartbeat, dizziness.",
+      "If the person is conscious and can swallow, give 15-20 grams of fast-acting carbohydrates.",
+      "Examples: 4 glucose tablets, 1/2 cup (120 ml) of juice or regular soda, or 1 tablespoon of sugar/honey.",
+      "Wait 15 minutes and recheck blood sugar if a meter is available.",
+      "If still low, repeat the treatment.",
+      "Once blood sugar returns to normal, give a small snack with protein and carbs (e.g., crackers with cheese).",
+      "If the person is unconscious, do not give anything by mouth. Call 108 immediately. Place them in the recovery position."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hypoglycemia+first+aid",
+    "warnings": [
+      "Do not give insulin, as this will lower blood sugar further.",
+      "Unconsciousness from low blood sugar is a medical emergency.",
+      "Avoid giving high-fat foods like chocolate initially, as they slow sugar absorption."
+    ],
+    "keywords": ["hypoglycemia", "low blood sugar", "diabetic", "glucose", "sugar", "sweating", "shaky"]
+  },
+  {
+    "id": 98,
+    "title": "Hyperglycemia (High Blood Sugar)",
+    "category": "Diabetic",
+    "emergency": "Medium",
+    "estimatedTime": "Ongoing, requires medical advice",
+    "steps": [
+      "Recognize symptoms: frequent urination, increased thirst, blurred vision, fatigue, headache.",
+      "Encourage the person to drink plenty of sugar-free fluids, like water.",
+      "Check blood sugar levels frequently if a meter is available.",
+      "Encourage light physical activity, like a short walk, if the person feels well enough and blood sugar is not extremely high (>250 mg/dL).",
+      "Follow the person's prescribed diabetes management plan for high blood sugar.",
+      "Do not exercise if ketones are present in the urine, as this can raise blood sugar further.",
+      "Seek medical advice if blood sugar remains high or if symptoms of ketoacidosis appear (fruity-smelling breath, nausea, vomiting, shortness of breath)."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Hyperglycemia+first+aid",
+    "warnings": [
+      "Very high blood sugar can lead to diabetic ketoacidosis (DKA), a life-threatening emergency.",
+      "Do not adjust insulin dosage without medical guidance.",
+      "Fruity breath, vomiting, and difficulty breathing are emergency signs. Call 108."
+    ],
+    "keywords": ["hyperglycemia", "high blood sugar", "diabetic", "thirsty", "frequent urination", "ketoacidosis"]
+  },
+  {
+    "id": 99,
+    "title": "Stingray Sting",
+    "category": "Bite/Sting",
+    "emergency": "Medium",
+    "estimatedTime": "30-90 minutes for pain relief",
+    "steps": [
+      "Call 108 if the sting is on the chest, abdomen, or neck, or if there are signs of a severe allergic reaction.",
+      "Immediately immerse the affected area in hot water (as hot as the person can tolerate without burning, typically 110-113°F or 43-45°C).",
+      "Keep the wound in hot water for 30 to 90 minutes. This helps neutralize the venom and relieve pain.",
+      "Gently clean the wound with soap and fresh water after the hot water soak.",
+      "Do not try to remove the barb if it is deeply embedded. Medical professionals should do this.",
+      "Cover the wound with a clean dressing.",
+      "Watch for signs of infection (redness, swelling, pus) in the following days."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Stingray+Sting+first+aid",
+    "warnings": [
+      "The stingray's barb can cause a deep puncture wound and is venomous.",
+      "Do not use cold water, as it can worsen the pain.",
+      "A tetanus shot may be required. All stingray injuries should be evaluated by a doctor."
+    ],
+    "keywords": ["stingray", "sting", "barb", "venom", "ocean", "hot water"]
+  },
+  {
+    "id": 100,
+    "title": "Foreign Object in Throat (Not Choking)",
+    "category": "Injuries",
+    "emergency": "Medium",
+    "estimatedTime": "Requires medical evaluation",
+    "steps": [
+      "If the person can breathe, speak, or cough, do NOT perform the Heimlich maneuver.",
+      "Encourage the person to cough forcefully to try and dislodge the object.",
+      "Have the person try to drink a small amount of water to see if it helps wash the object down.",
+      "Look inside the mouth. If the object is clearly visible and can be easily removed with fingers, attempt to do so. Do not poke blindly.",
+      "Do not give back blows if the person is upright and can breathe, as this could dislodge the object and cause choking.",
+      "If the object cannot be dislodged or the person has difficulty breathing, call 108.",
+      "Seek medical attention even if the object is coughed up, as it may have caused scratches or damage."
+    ],
+    "videoId": "https://www.youtube.com/results?search_query=Object+in+throat+first+aid",
+    "warnings": [
+      "This is different from a complete choking obstruction. Do not perform back blows or abdominal thrusts if the person can breathe.",
+      "Never poke at an object in the throat that you cannot see, as you may push it further down.",
+      "A persistent feeling of something stuck in the throat requires a medical evaluation."
+    ],
+    "keywords": ["object in throat", "stuck in throat", "swallowed", "fish bone", "food stuck", "not choking"]
+  }
+]
